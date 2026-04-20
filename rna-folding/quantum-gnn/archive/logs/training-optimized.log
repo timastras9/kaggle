@@ -1,0 +1,209 @@
+🚀 GPU acceleration enabled (Metal)
+╔═══════════════════════════════════════════╗
+║  Quantum Cybersecurity AI - Training      ║
+╚═══════════════════════════════════════════╝
+
+🔄 Epochs: 50
+📈 Learning Rate: 0.0050
+📁 Data: data/exploits/cyber_conversations.json
+ℹ️  RAG: Disabled (use --rag to enable)
+
+📦 Loaded 50 conversation pairs
+🧠 Initializing Quantum Cybersecurity GNN...
+📝 Training BPE tokenizer...
+✅ BPE tokenizer trained: 100 tokens (target: 100)
+📚 Vocabulary size: 100 tokens (BPE-based)
+🔨 Building conversation graphs with BPE tokenization...
+🔧 Initializing quantum embedding layer...
+🔧 Initializing circuit pool (8 circuits, 4 qubits) in parallel...
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Circuit pool ready (8 circuits initialized in parallel)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+🚀 Starting training...
+
+📊 Session ID: train-1763260260
+📈 View metrics: https://main.ai-platform-j3r.pages.dev/metrics?session=train-1763260260
+⏱️  Metrics interval: 300 seconds (smart batching enabled)
+
+2025/11/15 18:31:26 Epoch   0/50: Loss = 4.6446 (Best: 4.6446) LR = 0.00050 [Trained on 50 dialogs]
+2025/11/15 18:31:26    📊 Metrics submitted to dashboard (buffered 1 epochs)
+2025/11/15 18:31:52 Epoch   1/50: Loss = 4.4910 (Best: 4.4910) LR = 0.00140 [Trained on 50 dialogs]
+2025/11/15 18:32:18 Epoch   2/50: Loss = 4.2245 (Best: 4.2245) LR = 0.00230 [Trained on 50 dialogs]
+2025/11/15 18:32:44 Epoch   3/50: Loss = 3.8640 (Best: 3.8640) LR = 0.00320 [Trained on 50 dialogs]
+2025/11/15 18:33:10 Epoch   4/50: Loss = 3.4364 (Best: 3.4364) LR = 0.00410 [Trained on 50 dialogs]
+2025/11/15 18:33:36 Epoch   5/50: Loss = 3.0794 (Best: 3.0794) LR = 0.00500 [Trained on 50 dialogs]
+2025/11/15 18:34:02 Epoch   6/50: Loss = 2.8476 (Best: 2.8476) LR = 0.00499 [Trained on 50 dialogs]
+2025/11/15 18:34:28 Epoch   7/50: Loss = 2.7047 (Best: 2.7047) LR = 0.00498 [Trained on 50 dialogs]
+2025/11/15 18:34:53 Epoch   8/50: Loss = 2.6128 (Best: 2.6128) LR = 0.00495 [Trained on 50 dialogs]
+2025/11/15 18:35:19 Epoch   9/50: Loss = 2.5305 (Best: 2.5305) LR = 0.00490 [Trained on 50 dialogs]
+2025/11/15 18:35:45 Epoch  10/50: Loss = 2.4403 (Best: 2.4403) LR = 0.00485 [Trained on 50 dialogs]
+2025/11/15 18:36:11 Epoch  11/50: Loss = 2.4064 (Best: 2.4064) LR = 0.00479 [Trained on 50 dialogs]
+2025/11/15 18:36:37 Epoch  12/50: Loss = 2.3702 (Best: 2.3702) LR = 0.00471 [Trained on 50 dialogs]
+2025/11/15 18:36:37    📊 Metrics submitted to dashboard (buffered 1 epochs)
+2025/11/15 18:37:03 Epoch  13/50: Loss = 2.3618 (Best: 2.3618) LR = 0.00462 [Trained on 50 dialogs]
+2025/11/15 18:37:30 Epoch  14/50: Loss = 2.3421 (Best: 2.3421) LR = 0.00453 [Trained on 50 dialogs]
+2025/11/15 18:37:55 Epoch  15/50: Loss = 2.3246 (Best: 2.3246) LR = 0.00442 [Trained on 50 dialogs]
+2025/11/15 18:38:21 Epoch  16/50: Loss = 2.3052 (Best: 2.3052) LR = 0.00431 [Trained on 50 dialogs]
+2025/11/15 18:38:47 Epoch  17/50: Loss = 2.2886 (Best: 2.2886) LR = 0.00418 [Trained on 50 dialogs]
+2025/11/15 18:39:13 Epoch  18/50: Loss = 2.2805 (Best: 2.2805) LR = 0.00405 [Trained on 50 dialogs]
+2025/11/15 18:39:39 Epoch  19/50: Loss = 2.2715 (Best: 2.2715) LR = 0.00391 [Trained on 50 dialogs]
+2025/11/15 18:40:04 Epoch  20/50: Loss = 2.2458 (Best: 2.2458) LR = 0.00376 [Trained on 50 dialogs]
+2025/11/15 18:40:04 
+   [Test Generation]
+2025/11/15 18:40:05    Q: What is buffer overflow?
+2025/11/15 18:40:05    A: a</w> or li p asp</w> a</w> attac or li < p asp</w> t a</w> v
+2025/11/15 18:40:05 
+2025/11/15 18:40:31 Epoch  21/50: Loss = 2.2271 (Best: 2.2271) LR = 0.00361 [Trained on 50 dialogs]
+2025/11/15 18:40:57 Epoch  22/50: Loss = 2.2181 (Best: 2.2181) LR = 0.00345 [Trained on 50 dialogs]
+2025/11/15 18:41:23 Epoch  23/50: Loss = 2.2379 (Best: 2.2181) LR = 0.00329 [Trained on 50 dialogs]
+2025/11/15 18:41:49 Epoch  24/50: Loss = 2.1972 (Best: 2.1972) LR = 0.00312 [Trained on 50 dialogs]
+2025/11/15 18:41:49    📊 Metrics submitted to dashboard (buffered 1 epochs)
+2025/11/15 18:42:15 Epoch  25/50: Loss = 2.2234 (Best: 2.1972) LR = 0.00295 [Trained on 50 dialogs]
+2025/11/15 18:42:41 Epoch  26/50: Loss = 2.2035 (Best: 2.1972) LR = 0.00278 [Trained on 50 dialogs]
+2025/11/15 18:43:07 Epoch  27/50: Loss = 2.1771 (Best: 2.1771) LR = 0.00261 [Trained on 50 dialogs]
+2025/11/15 18:43:33 Epoch  28/50: Loss = 2.1676 (Best: 2.1676) LR = 0.00244 [Trained on 50 dialogs]
+2025/11/15 18:43:59 Epoch  29/50: Loss = 2.1654 (Best: 2.1654) LR = 0.00227 [Trained on 50 dialogs]
+2025/11/15 18:44:25 Epoch  30/50: Loss = 2.1531 (Best: 2.1531) LR = 0.00210 [Trained on 50 dialogs]
+2025/11/15 18:44:51 Epoch  31/50: Loss = 2.1707 (Best: 2.1531) LR = 0.00193 [Trained on 50 dialogs]
+2025/11/15 18:45:17 Epoch  32/50: Loss = 2.1676 (Best: 2.1531) LR = 0.00176 [Trained on 50 dialogs]
+2025/11/15 18:45:42 Epoch  33/50: Loss = 2.1744 (Best: 2.1531) LR = 0.00160 [Trained on 50 dialogs]
+2025/11/15 18:46:08 Epoch  34/50: Loss = 2.1593 (Best: 2.1531) LR = 0.00144 [Trained on 50 dialogs]
+2025/11/15 18:46:34 Epoch  35/50: Loss = 2.1645 (Best: 2.1531) LR = 0.00129 [Trained on 50 dialogs]
+2025/11/15 18:47:00 Epoch  36/50: Loss = 2.1399 (Best: 2.1399) LR = 0.00114 [Trained on 50 dialogs]
+2025/11/15 18:47:00    📊 Metrics submitted to dashboard (buffered 1 epochs)
+2025/11/15 18:47:26 Epoch  37/50: Loss = 2.1508 (Best: 2.1399) LR = 0.00100 [Trained on 50 dialogs]
+2025/11/15 18:47:52 Epoch  38/50: Loss = 2.1454 (Best: 2.1399) LR = 0.00087 [Trained on 50 dialogs]
+2025/11/15 18:48:18 Epoch  39/50: Loss = 2.1602 (Best: 2.1399) LR = 0.00074 [Trained on 50 dialogs]
+2025/11/15 18:48:43 Epoch  40/50: Loss = 2.1289 (Best: 2.1289) LR = 0.00063 [Trained on 50 dialogs]
+2025/11/15 18:48:43 
+   [Test Generation]
+2025/11/15 18:48:44    Q: What is buffer overflow?
+2025/11/15 18:48:44    A: a</w> v t a</w> v ti asp</w> a</w> v in asp</w> t a</w> v ti
+2025/11/15 18:48:44 
+2025/11/15 18:49:10 Epoch  41/50: Loss = 2.1369 (Best: 2.1289) LR = 0.00052 [Trained on 50 dialogs]
+2025/11/15 18:49:36 Epoch  42/50: Loss = 2.1187 (Best: 2.1187) LR = 0.00043 [Trained on 50 dialogs]
+2025/11/15 18:50:01 Epoch  43/50: Loss = 2.1585 (Best: 2.1187) LR = 0.00034 [Trained on 50 dialogs]
+2025/11/15 18:50:27 Epoch  44/50: Loss = 2.1336 (Best: 2.1187) LR = 0.00026 [Trained on 50 dialogs]
+2025/11/15 18:50:53 Epoch  45/50: Loss = 2.1477 (Best: 2.1187) LR = 0.00020 [Trained on 50 dialogs]
+2025/11/15 18:51:19 Epoch  46/50: Loss = 2.1419 (Best: 2.1187) LR = 0.00015 [Trained on 50 dialogs]
+2025/11/15 18:51:45 Epoch  47/50: Loss = 2.1496 (Best: 2.1187) LR = 0.00010 [Trained on 50 dialogs]
+2025/11/15 18:52:11 Epoch  48/50: Loss = 2.1355 (Best: 2.1187) LR = 0.00007 [Trained on 50 dialogs]
+2025/11/15 18:52:11    📊 Metrics submitted to dashboard (buffered 1 epochs)
+2025/11/15 18:52:37 Epoch  49/50: Loss = 2.1207 (Best: 2.1187) LR = 0.00006 [Trained on 50 dialogs]
+2025/11/15 18:52:37    📊 Metrics submitted to dashboard (buffered 1 epochs)
+
+✅ Training complete in 21m37.068034333s
+🎯 Final Loss: 2.1187
+
+🧪 Testing Cybersecurity Conversation Generation...
+
+👤 User: What is a buffer overflow?
+🤖 AI:   a</w>
+
+👤 User: How does SQL injection work?
+🤖 AI:   a</w> z asp</w> asp</w> a</w> attac or li :</w> ul on asp</w> a</w> .</w> _ ab :</w> ul on asp</w> a</w> attac or li :</w> ul on asp</w> asp</w> t
+
+👤 User: Tell me about XSS vulnerabilities
+🤖 AI:   a</w> v in a</w> h :</w> ul on asp</w> asp</w> t a</w> attac or li :</w> ul on asp</w> a</w> ti v ti v ti asp</w> t a</w> v t
+
+👤 User: How can I detect a DoS attack?
+🤖 AI:   on asp</w> a</w> v ti v ti asp</w> a</w> attac v ti v in asp</w> t a</w> attac or li :</w> ul on asp</w> t a</w> v </ t a</w>
+
+👤 User: What are Windows vulnerabilities?
+🤖 AI:   a</w> : ti attac or li :</w> ul on asp</w> t a</w> v </ a</w> ti v in asp</w> a</w> v ti v </ on asp</w> t a</w> z ab
+
+👤 User: Explain remote code execution
+🤖 AI:   a</w> h s</w> a</w> v in asp</w> t a</w> ti asp</w> asp</w> asp</w> a</w> attac or ac </ a</w> attac or _ ab :</w> ul on asp</w> t a</w> v
+
+👤 User: How do I secure my system?
+🤖 AI:   a</w> : ti attac or s</w> a</w> attac or li :</w> ul on asp</w> asp</w> ro f p asp</w> a</w> ti asp</w> t a</w> ti v ti v </ on
+
+👤 User: What is a zero-day exploit?
+🤖 AI:   a</w> ro f < p asp</w> a</w> ti asp</w> t a</w> ti asp</w> a</w> attac or li :</w> ul on asp</w> t a</w> ti v an a</w> ti attac v
+

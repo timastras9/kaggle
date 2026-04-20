@@ -1,0 +1,7 @@
+name = "quantum-gnn-metrics"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "./public"
+
+[[kv_namespaces]]
+binding = "METRICS_KV"
+id = "634df4fb3a6145ea96deefaf7824a176"

@@ -1,0 +1,75 @@
+╔═══════════════════════════════════════════════════════════════╗
+║         HISTORICAL BACKTESTER - AI PRE-TRAINING               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Symbol: BTCUSDT
+Leverage: 20.0x
+Position Size: 2.5% of balance
+Risk per Trade: 2.0% of account
+Interval: 1m
+Candles: 1000000
+Take Profit: 2.00%
+Stop Loss: 0.80%
+Max Hold: 150 candles
+Min Confidence: 40.00%
+
+Model loaded with 227369 existing trades
+
+Loading historical data from CSV: data/btc_1s/btc_1s_merged.csv
+Fetched 1000000 candles
+Data range: 2024-10-19 17:00 to 2024-10-31 06:46
+
+🤖 Initializing Ensemble ML predictor...
+✓ Ensemble ML ready - will learn from each trade
+
+════════════════════════════════════════════════════════════
+RUNNING BACKTEST...
+════════════════════════════════════════════════════════════
+
+════════════════════════════════════════════════════════════
+BACKTEST RESULTS
+════════════════════════════════════════════════════════════
+
+Total Trades: 4557
+Winning: 2245 | Losing: 2312
+Win Rate: 49.3%
+
+Long Trades: 0 (Wins: 0)
+Short Trades: 4556 (Wins: 2244)
+Short Win Rate: 49.3%
+
+Total P&L: -3.96%
+Final Balance: $9600.57 (started $10,000)
+Max Drawdown: 7.04%
+
+🤖 Ensemble ML Accuracy: 0.0% (4556 predictions)
+Learned Weights: RSI=0.92 MACD=0.93 EMA=0.93 Vol=0.80 BB=0.90 Mom=1.10
+
+════════════════════════════════════════════════════════════
+MODEL STATISTICS
+════════════════════════════════════════════════════════════
+Total Lifetime Trades: 231925
+Win Rate: 38.0%
+Profit Factor: 1.19
+Patterns Tracked: 15
+
+Top Performing Patterns:
+  1. Three Black Crows - Success: 50.6% (n=35726)
+  2. Hammer - Success: 48.0% (n=199)
+  3. Three White Soldiers - Success: 49.4% (n=34910)
+  4. Hanging Man - Success: 45.5% (n=134)
+  5. Bullish Engulfing - Success: 47.0% (n=413)
+
+Worst Performing Patterns (to avoid):
+  1. Doji - Success: 27.7% (n=46738)
+  2. Dragonfly Doji - Success: 29.4% (n=15501)
+  3. Gravestone Doji - Success: 32.0% (n=16874)
+  4. Long-Legged Doji - Success: 40.4% (n=47)
+  5. Spinning Top - Success: 41.3% (n=126)
+
+Model saved to: data/models/learned_model.json
+
+════════════════════════════════════════════════════════════
+AI is now pre-trained and ready for live paper trading!
+Run: ./bin/autonomous-trader -min-trades 0
+════════════════════════════════════════════════════════════

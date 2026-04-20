@@ -1,0 +1,58 @@
+LSTM Training Log v1
+Started: 2025-11-16T00:47:49-08:00
+Epochs: 20, LR: 0.0100, Hidden: 128, Layers: 2
+Data: data/linux_cmd_dialogs.json (807 pairs)
+Vocab Size: 5
+
+Epoch   0/20: Loss = 0.9336 (Best: 0.9336) LR = 0.01000
+Epoch   1/20: Loss = 0.7311 (Best: 0.7311) LR = 0.00953
+Epoch   2/20: Loss = 0.6921 (Best: 0.6921) LR = 0.00905
+Epoch   3/20: Loss = 0.6612 (Best: 0.6612) LR = 0.00858
+Epoch   4/20: Loss = 0.6263 (Best: 0.6263) LR = 0.00811
+Epoch   5/20: Loss = 0.5846 (Best: 0.5846) LR = 0.00763
+Epoch   6/20: Loss = 0.5369 (Best: 0.5369) LR = 0.00716
+Epoch   7/20: Loss = 0.4864 (Best: 0.4864) LR = 0.00668
+Epoch   8/20: Loss = 0.4361 (Best: 0.4361) LR = 0.00621
+Epoch   9/20: Loss = 0.3883 (Best: 0.3883) LR = 0.00574
+Epoch  10/20: Loss = 0.3443 (Best: 0.3443) LR = 0.00526
+
+   [Test Generation]
+   Q: What is buffer overflow?
+   A: [END] [START] [END] [START] [END] [END] [END] [END] [END] [START] [END] [START] [END] [END] [END] [END] [END] [START] [END] [END] [END] [END] [END] [END] [END] [START] [START] [END] [END] [END]
+
+Epoch  11/20: Loss = 0.3051 (Best: 0.3051) LR = 0.00479
+Epoch  12/20: Loss = 0.2713 (Best: 0.2713) LR = 0.00432
+Epoch  13/20: Loss = 0.2430 (Best: 0.2430) LR = 0.00384
+Epoch  14/20: Loss = 0.2198 (Best: 0.2198) LR = 0.00337
+Epoch  15/20: Loss = 0.2013 (Best: 0.2013) LR = 0.00289
+Epoch  16/20: Loss = 0.1867 (Best: 0.1867) LR = 0.00242
+Epoch  17/20: Loss = 0.1756 (Best: 0.1756) LR = 0.00195
+Epoch  18/20: Loss = 0.1674 (Best: 0.1674) LR = 0.00147
+Epoch  19/20: Loss = 0.1617 (Best: 0.1617) LR = 0.00100
+
+✅ Training complete!
+Final Loss: 0.1617
+Best Loss: 0.1617
+Log saved to: training1.log
+4361 (Best: 0.4361) LR = 0.00621
+Epoch   9/20: Loss = 0.3883 (Best: 0.3883) LR = 0.00574
+Epoch  10/20: Loss = 0.3443 (Best: 0.3443) LR = 0.00526
+
+   [Test Generation]
+   Q: What is buffer overflow?
+   A: [END] [START] [END] [START] [END] [END] [END] [END] [END] [START] [END] [START] [END] [END] [END] [END] [END] [START] [END] [END] [END] [END] [END] [END] [END] [START] [START] [END] [END] [END]
+
+Epoch  11/20: Loss = 0.3051 (Best: 0.3051) LR = 0.00479
+Epoch  12/20: Loss = 0.2713 (Best: 0.2713) LR = 0.00432
+Epoch  13/20: Loss = 0.2430 (Best: 0.2430) LR = 0.00384
+Epoch  14/20: Loss = 0.2198 (Best: 0.2198) LR = 0.00337
+Epoch  15/20: Loss = 0.2013 (Best: 0.2013) LR = 0.00289
+Epoch  16/20: Loss = 0.1867 (Best: 0.1867) LR = 0.00242
+Epoch  17/20: Loss = 0.1756 (Best: 0.1756) LR = 0.00195
+Epoch  18/20: Loss = 0.1674 (Best: 0.1674) LR = 0.00147
+Epoch  19/20: Loss = 0.1617 (Best: 0.1617) LR = 0.00100
+
+✅ Training complete!
+Final Loss: 0.1617
+Best Loss: 0.1617
+Log saved to: training1.log

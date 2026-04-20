@@ -1,0 +1,32 @@
+⚡ FAST MODE ENABLED: Using classical approximation (100x+ faster)
+╔═══════════════════════════════════════════╗
+║  Quantum Cybersecurity AI - Training      ║
+╚═══════════════════════════════════════════╝
+
+🔄 Epochs: 100
+📈 Learning Rate: 0.0100
+📁 Data: data/linux_cmd_dialogs.json
+💾 Metrics: metrics
+ℹ️  RAG: Disabled (use --rag to enable)
+
+📦 Loaded 807 conversation pairs
+🧠 Initializing Quantum Cybersecurity GNN...
+💾 Local metrics: metrics/train-1763280904.json
+📝 Training BPE tokenizer...
+✅ BPE tokenizer trained: 500 tokens (target: 500)
+📚 Vocabulary size: 500 tokens (BPE-based)
+🔨 Building conversation graphs with BPE tokenization...
+📚 Loading GloVe embeddings from data/embeddings/glove.6B.100d.txt...
+✅ Loaded 400000 GloVe embeddings (dim=100)
+🎯 Using GloVe dimension: 100
+🚀 FAST MODE: Using classical approximation (100x+ faster)
+🔧 Initializing fast quantum embedding layer...
+🔄 Initializing token embeddings from GloVe...
+✅ Initialized 459/500 tokens from GloVe (91.8% coverage)
+🚀 Starting training...
+
+📊 Session ID: train-1763280904
+📈 View metrics: https://quantum-gnn-metrics.pages.dev/metrics?session=train-1763280904
+⏱️  Metrics interval: 300 seconds (smart batching enabled)
+
+📉 Using Linear Decay (0.0100 -> 0.00100 over 100 epochs)

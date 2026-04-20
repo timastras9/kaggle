@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Gradio
+.gradio/
+
+# SQLite databases
+*.db
+
+# Generated reports
+triage_report_*.md
+
+# Model files (too large for git)
+models/*.bin
+models/*.safetensors
+
+# Temporary files
+*.tmp
+*.temp
+
+# Kaggle
+kaggle.json
+
+# Large media files (store separately)
+*.mp4
+*.mov
+*.avi

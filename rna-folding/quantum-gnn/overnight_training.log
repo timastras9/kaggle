@@ -1,0 +1,274 @@
+╔══════════════════════════════════════════════════════════════╗
+║        QUANTUM GNN TRAINING SYSTEM - Bitcoin Predictor      ║
+╚══════════════════════════════════════════════════════════════╝
+
+⚡ Fast mode enabled for training
+
+📊 Step 1: Loading historical candle data...
+✓ Loaded 1900800 candles from data/btc_1s/btc_1s_merged.csv
+
+🔬 Step 2: Generating training examples...
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✓ Generated 1900690 training examples
+  - BUY:  260651 (13.7%)
+  - HOLD: 1392598 (73.3%)
+  - SELL: 247441 (13.0%)
+
+✂️  Step 3: Splitting data (chronological)...
+✓ Train: 1330483 (70%), Val: 285103 (15%), Test: 285104 (15%)
+
+🔮 Step 4: Initializing quantum predictor...
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✓ Quantum GNN initialized (28→20→20→20→3)
+  - Total trainable parameters: ~2,520
+
+🚀 Step 5: Training quantum GNN...
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Epoch │ LR      │ Train Loss │ Train Acc │ Val Loss │ Val Acc │ Time   │ Status
+──────┼─────────┼────────────┼───────────┼──────────┼─────────┼────────┼────────
+   1  │ 0.00100 │   1.0999   │  18.30%   │  1.0983  │ 42.76% │  14.0s │ ✓ best
+   2  │ 0.00100 │   1.0972   │  49.49%   │  1.0984  │ 29.20% │  14.2s │ 
+   3  │ 0.00100 │   1.0998   │  23.04%   │  1.0974  │ 52.61% │  14.0s │ ✓ best
+   4  │ 0.00100 │   1.0974   │  44.60%   │  1.0988  │ 25.08% │  14.0s │ 
+   5  │ 0.00100 │   1.0995   │  28.17%   │  1.0971  │ 54.75% │  14.1s │ ✓ best
+   6  │ 0.00100 │   1.0979   │  37.53%   │  1.0994  │ 21.53% │  14.1s │ 
+   7  │ 0.00100 │   1.0990   │  35.39%   │  1.0974  │ 52.42% │  14.0s │ 
+   8  │ 0.00100 │   1.0985   │  30.27%   │  1.1001  │ 22.21% │  14.1s │ 
+   9  │ 0.00100 │   1.0985   │  42.30%   │  1.0980  │ 39.12% │  14.0s │ 
+  10  │ 0.00100 │   1.0991   │  23.96%   │  1.1003  │ 22.10% │  14.0s │ ⏸ stopped
+
+⏸️  Early stopping: no improvement for 5 epochs (best val acc: 54.75%)
+
+📈 Step 6: Evaluating on test set...
+✓ Test accuracy: 15.00%
+
+📊 Confusion Matrix:
+           Predicted →
+         BUY   HOLD  SELL
+BUY  │ 37027     82   6255
+HOLD │ 171946    279  30327
+SELL │ 33652     72   5464
+
+📈 Per-Class Metrics:
+BUY  │ Precision: 15.26% │ Recall: 85.39% │ F1: 25.89%
+HOLD  │ Precision: 64.43% │ Recall: 0.14% │ F1: 0.27%
+SELL  │ Precision: 13.00% │ Recall: 13.94% │ F1: 13.45%
+
+
+💾 Step 7: Saving trained model...
+✓ Model saved to models/quantum_gnn_trained.json
+
+╔══════════════════════════════════════════════════════════════╗
+║                    TRAINING COMPLETE!                        ║
+╚══════════════════════════════════════════════════════════════╝
+
+🎯 Final Results:
+  - Test Accuracy: 15.00%
+  - Model: models/quantum_gnn_trained.json
+
+Next: Use this trained model in trading-dashboard by loading it on startup

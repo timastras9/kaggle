@@ -1,0 +1,37 @@
+{
+  "sessionId": "train-1763280904",
+  "startTime": "2025-11-16T00:15:04.469632-08:00",
+  "status": "running",
+  "config": {
+    "model": {
+      "vocabSize": 0,
+      "embeddingDim": 32,
+      "hiddenDim": 32,
+      "numLayers": 2,
+      "numHeads": 2,
+      "numQubits": 6
+    },
+    "training": {
+      "epochs": 100,
+      "learningRate": 0.01,
+      "batchSize": 1,
+      "warmupEpochs": 10,
+      "useGpu": false
+    },
+    "data": {
+      "dataPath": "data/linux_cmd_dialogs.json",
+      "maxPairs": 1000,
+      "ragEnabled": false
+    },
+    "system": {
+      "os": "darwin",
+      "cpuCores": 12,
+      "gpuAvailable": false,
+      "goVersion": "go1.25.1"
+    }
+  },
+  "metrics": [],
+  "bestLoss": 1000,
+  "finalLoss": 0,
+  "totalEpochs": 0
+}

@@ -1,0 +1,2 @@
+/Users/tim/kaggle/rna-folding/src/model.py:29: UserWarning: The operator 'aten::logspace.out' is not currently supported on the MPS backend and will fall back to run on the CPU. This may have performance implications. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/mps/MPSFallback.mm:15.)
+  boundaries = torch.logspace(0, np.log2(max_len), num_buckets - 1, base=2, device=device)

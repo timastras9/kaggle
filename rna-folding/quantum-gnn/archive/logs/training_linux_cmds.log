@@ -1,0 +1,118 @@
+⚡ FAST MODE ENABLED: Using classical approximation (100x+ faster)
+╔═══════════════════════════════════════════╗
+║  Quantum Cybersecurity AI - Training      ║
+╚═══════════════════════════════════════════╝
+
+🔄 Epochs: 50
+📈 Learning Rate: 0.0100
+📁 Data: data/linux_cmd_dialogs.json
+💾 Metrics: metrics
+ℹ️  RAG: Disabled (use --rag to enable)
+
+📦 Loaded 807 conversation pairs
+🧠 Initializing Quantum Cybersecurity GNN...
+💾 Local metrics: metrics/train-1763276341.json
+📝 Training BPE tokenizer...
+✅ BPE tokenizer trained: 500 tokens (target: 500)
+📚 Vocabulary size: 500 tokens (BPE-based)
+🔨 Building conversation graphs with BPE tokenization...
+🚀 FAST MODE: Using classical approximation (100x+ faster)
+🔧 Initializing fast quantum embedding layer...
+🚀 Starting training...
+
+📊 Session ID: train-1763276341
+📈 View metrics: https://quantum-gnn-metrics.pages.dev/metrics?session=train-1763276341
+⏱️  Metrics interval: 300 seconds (smart batching enabled)
+
+2025/11/15 22:59:02 Epoch   0/50: Loss = 2.7971 (Best: 2.7971) LR = 0.00100 [Trained on 807 dialogs]
+2025/11/15 22:59:04    📊 Metrics submitted to dashboard (buffered 1 epochs)
+2025/11/15 22:59:04 Epoch   1/50: Loss = 2.5570 (Best: 2.5570) LR = 0.00280 [Trained on 807 dialogs]
+2025/11/15 22:59:05 Epoch   2/50: Loss = 2.5712 (Best: 2.5570) LR = 0.00460 [Trained on 807 dialogs]
+2025/11/15 22:59:06 Epoch   3/50: Loss = 2.7102 (Best: 2.5570) LR = 0.00640 [Trained on 807 dialogs]
+2025/11/15 22:59:07 Epoch   4/50: Loss = 2.8597 (Best: 2.5570) LR = 0.00820 [Trained on 807 dialogs]
+2025/11/15 22:59:08 Epoch   5/50: Loss = 2.8753 (Best: 2.5570) LR = 0.01000 [Trained on 807 dialogs]
+2025/11/15 22:59:09 Epoch   6/50: Loss = 2.9202 (Best: 2.5570) LR = 0.00999 [Trained on 807 dialogs]
+2025/11/15 22:59:09 Epoch   7/50: Loss = 2.9004 (Best: 2.5570) LR = 0.00995 [Trained on 807 dialogs]
+2025/11/15 22:59:10 Epoch   8/50: Loss = 2.9963 (Best: 2.5570) LR = 0.00989 [Trained on 807 dialogs]
+2025/11/15 22:59:11 Epoch   9/50: Loss = 2.7614 (Best: 2.5570) LR = 0.00981 [Trained on 807 dialogs]
+2025/11/15 22:59:12 Epoch  10/50: Loss = 2.8902 (Best: 2.5570) LR = 0.00970 [Trained on 807 dialogs]
+2025/11/15 22:59:13 Epoch  11/50: Loss = 2.8077 (Best: 2.5570) LR = 0.00957 [Trained on 807 dialogs]
+2025/11/15 22:59:14 Epoch  12/50: Loss = 2.9035 (Best: 2.5570) LR = 0.00942 [Trained on 807 dialogs]
+2025/11/15 22:59:15 Epoch  13/50: Loss = 2.8825 (Best: 2.5570) LR = 0.00925 [Trained on 807 dialogs]
+2025/11/15 22:59:16 Epoch  14/50: Loss = 2.7741 (Best: 2.5570) LR = 0.00905 [Trained on 807 dialogs]
+2025/11/15 22:59:16 Epoch  15/50: Loss = 2.7777 (Best: 2.5570) LR = 0.00884 [Trained on 807 dialogs]
+2025/11/15 22:59:17 Epoch  16/50: Loss = 2.8064 (Best: 2.5570) LR = 0.00861 [Trained on 807 dialogs]
+2025/11/15 22:59:18 Epoch  17/50: Loss = 2.7451 (Best: 2.5570) LR = 0.00836 [Trained on 807 dialogs]
+2025/11/15 22:59:19 Epoch  18/50: Loss = 2.8368 (Best: 2.5570) LR = 0.00810 [Trained on 807 dialogs]
+2025/11/15 22:59:20 Epoch  19/50: Loss = 2.7599 (Best: 2.5570) LR = 0.00782 [Trained on 807 dialogs]
+2025/11/15 22:59:21 Epoch  20/50: Loss = 2.6918 (Best: 2.5570) LR = 0.00753 [Trained on 807 dialogs]
+2025/11/15 22:59:21 
+   [Test Generation]
+2025/11/15 22:59:21    Q: What is buffer overflow?
+2025/11/15 22:59:21    A: the</w> al o</w> archive</w> con mes ce</w> 256 for tu and stics</w> and and buil
+2025/11/15 22:59:21 
+2025/11/15 22:59:22 Epoch  21/50: Loss = 2.7549 (Best: 2.5570) LR = 0.00722 [Trained on 807 dialogs]
+2025/11/15 22:59:23 Epoch  22/50: Loss = 2.6269 (Best: 2.5570) LR = 0.00690 [Trained on 807 dialogs]
+2025/11/15 22:59:24 Epoch  23/50: Loss = 2.6573 (Best: 2.5570) LR = 0.00658 [Trained on 807 dialogs]
+2025/11/15 22:59:24 Epoch  24/50: Loss = 2.6528 (Best: 2.5570) LR = 0.00625 [Trained on 807 dialogs]
+2025/11/15 22:59:25 Epoch  25/50: Loss = 2.5794 (Best: 2.5570) LR = 0.00591 [Trained on 807 dialogs]
+2025/11/15 22:59:26 Epoch  26/50: Loss = 2.5561 (Best: 2.5561) LR = 0.00557 [Trained on 807 dialogs]
+2025/11/15 22:59:27 Epoch  27/50: Loss = 2.5356 (Best: 2.5356) LR = 0.00522 [Trained on 807 dialogs]
+2025/11/15 22:59:28 Epoch  28/50: Loss = 2.5695 (Best: 2.5356) LR = 0.00488 [Trained on 807 dialogs]
+2025/11/15 22:59:29 Epoch  29/50: Loss = 2.5041 (Best: 2.5041) LR = 0.00453 [Trained on 807 dialogs]
+2025/11/15 22:59:30 Epoch  30/50: Loss = 2.5040 (Best: 2.5040) LR = 0.00419 [Trained on 807 dialogs]
+2025/11/15 22:59:31 Epoch  31/50: Loss = 2.4447 (Best: 2.4447) LR = 0.00385 [Trained on 807 dialogs]
+2025/11/15 22:59:32 Epoch  32/50: Loss = 2.4218 (Best: 2.4218) LR = 0.00352 [Trained on 807 dialogs]
+2025/11/15 22:59:32 Epoch  33/50: Loss = 2.3985 (Best: 2.3985) LR = 0.00320 [Trained on 807 dialogs]
+2025/11/15 22:59:33 Epoch  34/50: Loss = 2.3638 (Best: 2.3638) LR = 0.00288 [Trained on 807 dialogs]
+2025/11/15 22:59:34 Epoch  35/50: Loss = 2.3927 (Best: 2.3638) LR = 0.00258 [Trained on 807 dialogs]
+2025/11/15 22:59:35 Epoch  36/50: Loss = 2.3547 (Best: 2.3547) LR = 0.00228 [Trained on 807 dialogs]
+2025/11/15 22:59:36 Epoch  37/50: Loss = 2.3620 (Best: 2.3547) LR = 0.00200 [Trained on 807 dialogs]
+2025/11/15 22:59:37 Epoch  38/50: Loss = 2.3136 (Best: 2.3136) LR = 0.00174 [Trained on 807 dialogs]
+2025/11/15 22:59:38 Epoch  39/50: Loss = 2.3014 (Best: 2.3014) LR = 0.00149 [Trained on 807 dialogs]
+2025/11/15 22:59:39 Epoch  40/50: Loss = 2.2843 (Best: 2.2843) LR = 0.00126 [Trained on 807 dialogs]
+2025/11/15 22:59:39 
+   [Test Generation]
+2025/11/15 22:59:39    Q: What is buffer overflow?
+2025/11/15 22:59:39    A: use</w> es progr for y for com lete</w> sear rom</w> [PAD] direct our expla dow
+2025/11/15 22:59:39 
+2025/11/15 22:59:40 Epoch  41/50: Loss = 2.2740 (Best: 2.2740) LR = 0.00105 [Trained on 807 dialogs]
+2025/11/15 22:59:41 Epoch  42/50: Loss = 2.2692 (Best: 2.2692) LR = 0.00085 [Trained on 807 dialogs]
+2025/11/15 22:59:41 Epoch  43/50: Loss = 2.2491 (Best: 2.2491) LR = 0.00068 [Trained on 807 dialogs]
+2025/11/15 22:59:42 Epoch  44/50: Loss = 2.2411 (Best: 2.2411) LR = 0.00053 [Trained on 807 dialogs]
+2025/11/15 22:59:43 Epoch  45/50: Loss = 2.2273 (Best: 2.2273) LR = 0.00040 [Trained on 807 dialogs]
+2025/11/15 22:59:44 Epoch  46/50: Loss = 2.2206 (Best: 2.2206) LR = 0.00029 [Trained on 807 dialogs]
+2025/11/15 22:59:45 Epoch  47/50: Loss = 2.2135 (Best: 2.2135) LR = 0.00021 [Trained on 807 dialogs]
+2025/11/15 22:59:46 Epoch  48/50: Loss = 2.2125 (Best: 2.2125) LR = 0.00015 [Trained on 807 dialogs]
+2025/11/15 22:59:47 Epoch  49/50: Loss = 2.2057 (Best: 2.2057) LR = 0.00011 [Trained on 807 dialogs]
+2025/11/15 23:00:17    📊 Metrics submitted to dashboard (buffered 1 epochs)
+
+✅ Training complete in 1m15.852721125s
+🎯 Final Loss: 2.2057
+
+🧪 Testing Cybersecurity Conversation Generation...
+
+👤 User: What is a buffer overflow?
+🤖 AI:   use</w> par for y</w>, age</w> twor o</w> </w> pi variable</w> •</w> func id</w> j es w> id</w> do</w> w> for age</w> age</w> ables</w> ex se</w> for : age</w> age</w>
+
+👤 User: How does SQL injection work?
+🤖 AI:   use</w> inter pula id</w>, twor for process</w> in</w> o</w> process</w> ec by</w> for id</w> encode</w>, </w> twor tor</w> for tor</w>, ver ex : at twor lin :
+
+👤 User: Tell me about XSS vulnerabilities
+🤖 AI:   the</w> files</w> q pula y</w> </w> age</w> ab w> by</w> o</w> id</w> d</w> by</w> func j, age</w> for w> j twor twor ver for id</w> twor ze</w> lin com
+
+👤 User: How can I detect a DoS attack?
+🤖 AI:   the</w> expla id</w> age</w> o</w> o</w> in</w> o</w> ec •</w> command</w> tics</w> st encode</w> id</w> do</w> j id</w> do</w> twor ze</w> ables</w> : com age</w> id</w> age</w> ver lin for
+
+👤 User: What are Windows vulnerabilities?
+🤖 AI:   the</w> > en</w> •</w> id</w> id</w>, ari o</w> by</w> id</w> •</w> id</w> o</w> d</w> id</w> do</w> age</w>, twor w> : </w> for com : for twor com twor
+
+👤 User: Explain remote code execution
+🤖 AI:   the</w> y format</w> •</w> i</w> for po twor o</w> process</w> by</w> pi d</w> id</w> tics</w> ze</w> tics</w> age</w> w> age</w> j tor</w> twor id</w> com id</w> ver : age</w> ver
+
+👤 User: How do I secure my system?
+🤖 AI:   the</w> w> w> age</w> for process</w> for output</w> process</w> for j ze</w> exec for es </w>, id</w> id</w> j </w> twor ver ex at com com com twor com
+
+👤 User: What is a zero-day exploit?
+🤖 AI:   the</w> tu</w> ze</w> for ze</w> po id</w> id</w> for process</w> ec d</w> tics</w> d</w> age</w> encode</w> </w> age</w> twor j : </w> ver age</w> ver com ze</w> age</w> by</w> :
+

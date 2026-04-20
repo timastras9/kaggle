@@ -1,0 +1,98 @@
+{
+  "sessionId": "train-1763274313",
+  "startTime": "2025-11-15T22:25:13.583994-08:00",
+  "status": "running",
+  "config": {
+    "model": {
+      "vocabSize": 0,
+      "embeddingDim": 32,
+      "hiddenDim": 32,
+      "numLayers": 2,
+      "numHeads": 2,
+      "numQubits": 6
+    },
+    "training": {
+      "epochs": 5,
+      "learningRate": 0.01,
+      "batchSize": 1,
+      "warmupEpochs": 0,
+      "useGpu": false
+    },
+    "data": {
+      "dataPath": "data/exploits/final_cyber_training.json",
+      "maxPairs": 10,
+      "ragEnabled": false
+    },
+    "system": {
+      "os": "darwin",
+      "cpuCores": 12,
+      "gpuAvailable": false,
+      "goVersion": "go1.25.1"
+    }
+  },
+  "metrics": [
+    {
+      "epoch": 0,
+      "loss": 5.364269164544508,
+      "bestLoss": 5.364269164544508,
+      "learningRate": 0.001,
+      "dialogs": 10,
+      "timestamp": "2025-11-15T22:25:14.606008-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 29.1,
+      "memoryMB": 8.908462524414062,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 1,
+      "loss": 3.179836921732748,
+      "bestLoss": 3.179836921732748,
+      "learningRate": 0.0028000000000000004,
+      "dialogs": 10,
+      "timestamp": "2025-11-15T22:25:15.569889-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 0.4,
+      "memoryMB": 10.407302856445312,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 2,
+      "loss": 1.836316999387466,
+      "bestLoss": 1.836316999387466,
+      "learningRate": 0.0046,
+      "dialogs": 10,
+      "timestamp": "2025-11-15T22:25:15.983643-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 8.3,
+      "memoryMB": 11.678466796875,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 3,
+      "loss": 1.6621124364053625,
+      "bestLoss": 1.6621124364053625,
+      "learningRate": 0.0064,
+      "dialogs": 10,
+      "timestamp": "2025-11-15T22:25:16.402019-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 13.8,
+      "memoryMB": 6.869865417480469,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 4,
+      "loss": 0.8555246577464743,
+      "bestLoss": 0.8555246577464743,
+      "learningRate": 0.008199999999999999,
+      "dialogs": 10,
+      "timestamp": "2025-11-15T22:25:16.812366-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 6.5,
+      "memoryMB": 8.0390625,
+      "gpuPercent": 0
+    }
+  ],
+  "bestLoss": 0.8555246577464743,
+  "finalLoss": 0.8555246577464743,
+  "totalEpochs": 5
+}

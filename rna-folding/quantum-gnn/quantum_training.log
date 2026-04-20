@@ -1,0 +1,67 @@
+=== Quantum Trading Predictor Training ===
+Data: data/btc_1s/btc_1s_merged.csv
+Model: models/learned_model.json
+Epochs: 10
+Learning rate: 0.0100
+
+[1/4] Loading learned model...
+Loaded model with 0 pattern stats, win rate: 0.0%
+
+[2/4] Loading candle data...
+Loaded 100000 candles
+
+[3/4] Creating quantum predictor...
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+Created predictor: 20 input -> 16 hidden -> 3 output
+
+[4/4] Training with pattern knowledge...

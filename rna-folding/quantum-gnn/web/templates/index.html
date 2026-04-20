@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Command Center</title>
+    <link rel="stylesheet" href="/static/css/cyber.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">CYBER COMMAND CENTER</div>
+        <div class="status-bar">
+            <div class="status-item">
+                <span class="status-dot"></span>
+                <span>MODEL: ONLINE</span>
+            </div>
+            <div class="status-item">
+                <span class="status-dot"></span>
+                <span>VOCAB: <span id="vocab-size">918</span></span>
+            </div>
+            <div class="status-item">
+                <span class="status-dot"></span>
+                <span>PATTERNS: <span id="pattern-count">6928</span></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <!-- Sidebar with Quick Commands -->
+        <aside class="sidebar">
+            <h3>Quick Commands</h3>
+            <div class="quick-command" onclick="sendQuickCommand('what is ls?')">
+                <div class="cmd-name">ls</div>
+                <div class="cmd-desc">List directory contents</div>
+            </div>
+            <div class="quick-command" onclick="sendQuickCommand('what does grep do?')">
+                <div class="cmd-name">grep</div>
+                <div class="cmd-desc">Search text patterns</div>
+            </div>
+            <div class="quick-command" onclick="sendQuickCommand('explain the mount command')">
+                <div class="cmd-name">mount</div>
+                <div class="cmd-desc">Mount file systems</div>
+            </div>
+            <div class="quick-command" onclick="sendQuickCommand('what is chmod?')">
+                <div class="cmd-name">chmod</div>
+                <div class="cmd-desc">Change file permissions</div>
+            </div>
+            <div class="quick-command" onclick="sendQuickCommand('how to use tar?')">
+                <div class="cmd-name">tar</div>
+                <div class="cmd-desc">Archive files</div>
+            </div>
+            <div class="quick-command" onclick="sendQuickCommand('what does ssh do?')">
+                <div class="cmd-name">ssh</div>
+                <div class="cmd-desc">Secure shell connection</div>
+            </div>
+            <div class="quick-command" onclick="sendQuickCommand('explain awk')">
+                <div class="cmd-name">awk</div>
+                <div class="cmd-desc">Text processing</div>
+            </div>
+            <div class="quick-command" onclick="sendQuickCommand('what is sed?')">
+                <div class="cmd-name">sed</div>
+                <div class="cmd-desc">Stream editor</div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <section class="chat-container">
+            <div class="chat-header">
+                <div class="chat-title">NEURAL INTERFACE</div>
+                <div class="model-info">N-gram + MLE + Retrieval | v1.0</div>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">
+                    <div class="message-content">
+                        SYSTEM INITIALIZED<br>
+                        Neural language model loaded with 918 word vocabulary.<br>
+                        Ready to process queries about Linux commands and system operations.<br>
+                        Type your query below or select a quick command.
+                    </div>
+                    <div class="message-time" id="init-time"></div>
+                </div>
+            </div>
+
+            <div class="typing-indicator" id="typing-indicator">
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <span class="command-prompt">&gt;</span>
+                    <input type="text" id="user-input" placeholder="Enter command query..." autocomplete="off">
+                    <button id="send-btn">SEND</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Panel -->
+        <aside class="stats-panel">
+            <h3>System Stats</h3>
+            <div class="stat-card">
+                <div class="stat-label">Messages Sent</div>
+                <div class="stat-value" id="msg-count">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Avg Response Time</div>
+                <div class="stat-value" id="avg-response">0ms</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Session Duration</div>
+                <div class="stat-value" id="session-time">00:00</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Response Times</div>
+                <div class="stat-chart" id="response-chart"></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Model Type</div>
+                <div class="stat-value" style="font-size: 14px;">3-gram MLE</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Contexts</div>
+                <div class="stat-value" id="context-count">2377</div>
+            </div>
+
+            <h3 style="margin-top: 20px;">Direct Terminal</h3>
+            <div class="terminal-panel">
+                <div class="terminal-header">SHELL ACCESS</div>
+                <div class="terminal-output" id="terminal-output">
+                    <div class="terminal-line output">Terminal ready. Type commands directly.</div>
+                </div>
+                <div class="terminal-input-wrapper">
+                    <span class="terminal-prompt">$</span>
+                    <input type="text" id="terminal-input" placeholder="Enter command..." autocomplete="off">
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

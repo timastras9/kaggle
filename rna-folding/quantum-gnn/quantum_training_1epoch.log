@@ -1,0 +1,82 @@
+=== Quantum Trading Predictor Training ===
+Data: data/btc_1s/btc_1s_merged.csv
+Model: models/learned_model.json
+Epochs: 1
+Learning rate: 0.0010
+
+[1/4] Loading learned model...
+Loaded model with 0 pattern stats, win rate: 0.0%
+
+[2/4] Loading candle data...
+Loaded 10000 candles
+
+[3/4] Creating quantum predictor...
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (5 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+✅ Parallel CPU quantum circuit initialized (4 qubits, 12 threads)
+Created predictor: 20 input -> 16 hidden -> 3 output
+
+[4/4] Training with pattern knowledge...
+  Epoch 1/1: 10.1% (1000/9940 samples)  Epoch 1/1: 20.1% (2000/9940 samples)  Epoch 1/1: 30.2% (3000/9940 samples)  Epoch 1/1: 40.2% (4000/9940 samples)  Epoch 1/1: 50.3% (5000/9940 samples)  Epoch 1/1: 60.4% (6000/9940 samples)  Epoch 1/1: 70.4% (7000/9940 samples)  Epoch 1/1: 80.5% (8000/9940 samples)  Epoch 1/1: 90.5% (9000/9940 samples)
+  Epoch 1/1 complete: Loss=1.0720, Accuracy=74.2%, Time=22s
+
+Training completed in 22s
+Epochs: 1
+Samples: 9940
+Final loss: 10655.4986
+Accuracy: 74.2%
+
+Saving predictor to models/quantum_predictor.json...
+Predictor saved successfully!
+
+=== Testing Predictor ===
+Test prediction: HOLD (35.0% confidence)
+Buy: 32.2%, Hold: 35.0%, Sell: 32.8%

@@ -1,0 +1,63 @@
+⚡ FAST MODE ENABLED: Using classical approximation (100x+ faster)
+╔═══════════════════════════════════════════╗
+║  Quantum Cybersecurity AI - Training      ║
+╚═══════════════════════════════════════════╝
+
+🔄 Epochs: 5
+📈 Learning Rate: 0.0100
+📁 Data: data/exploits/final_cyber_training.json
+💾 Metrics: metrics
+ℹ️  RAG: Disabled (use --rag to enable)
+
+📦 Loaded 10 conversation pairs
+🧠 Initializing Quantum Cybersecurity GNN...
+💾 Local metrics: metrics/train-1763274313.json
+📝 Training BPE tokenizer...
+✅ BPE tokenizer trained: 500 tokens (target: 500)
+📚 Vocabulary size: 500 tokens (BPE-based)
+🔨 Building conversation graphs with BPE tokenization...
+🚀 FAST MODE: Using classical approximation (100x+ faster)
+🔧 Initializing fast quantum embedding layer...
+🚀 Starting training...
+
+📊 Session ID: train-1763274313
+📈 View metrics: https://quantum-gnn-metrics.pages.dev/metrics?session=train-1763274313
+⏱️  Metrics interval: 300 seconds (smart batching enabled)
+
+2025/11/15 22:25:14 Epoch   0/5: Loss = 5.3643 (Best: 5.3643) LR = 0.00100 [Trained on 10 dialogs]
+2025/11/15 22:25:15    📊 Metrics submitted to dashboard (buffered 1 epochs)
+2025/11/15 22:25:15 Epoch   1/5: Loss = 3.1798 (Best: 3.1798) LR = 0.00280 [Trained on 10 dialogs]
+2025/11/15 22:25:15 Epoch   2/5: Loss = 1.8363 (Best: 1.8363) LR = 0.00460 [Trained on 10 dialogs]
+2025/11/15 22:25:16 Epoch   3/5: Loss = 1.6621 (Best: 1.6621) LR = 0.00640 [Trained on 10 dialogs]
+2025/11/15 22:25:16 Epoch   4/5: Loss = 0.8555 (Best: 0.8555) LR = 0.00820 [Trained on 10 dialogs]
+2025/11/15 22:25:19    📊 Metrics submitted to dashboard (buffered 1 epochs)
+
+✅ Training complete in 5.484562458s
+🎯 Final Loss: 0.8555
+
+🧪 Testing Cybersecurity Conversation Generation...
+
+👤 User: What is a buffer overflow?
+🤖 AI:   i</w> cur cur **************** s th af st</w> attern</w> function_definition></w> mar hel hel or</w> ph jenkins</w> ph ho platform</w> platform</w> \\n\</w> " @ * ser for [START] upload ht you</w>
+
+👤 User: How does SQL injection work?
+🤖 AI:   i</w> upload aul p</w> comm th ad th marriage</w> ad -------------------------------- jenkins</w> upload ph platform</w> -- jenkins</w> upload ph ph ts</w> * " tp</w> jenkins</w> ht 80}</w> * for for
+
+👤 User: Tell me about XSS vulnerabilities
+🤖 AI:   i</w> platform</w> ic typ 1</w> jenkins</w> s n jenkins</w> st</w> 80}</w> n 80}</w> hel platform</w> th upload -- th @ jenkins</w> ph 0 upload tp</w> th upload [START] 80}</w> ht
+
+👤 User: How can I detect a DoS attack?
+🤖 AI:   jenkins</w> cr n compon ad marriage</w> marriage</w> jen or</w> or</w> </ or</w> -- platform</w> ph -- } upload upload ph ser * th 80}</w> for ht # for ts</w> ph
+
+👤 User: What are Windows vulnerabilities?
+🤖 AI:   i</w> sec. ****************. ern</w> or af \n#** st</w> ad jenkins</w> hel ph ph jenkins</w> ph th platform</w> } php</w> ph upload @ # # privileg ph [START] upload
+
+👤 User: Explain remote code execution
+🤖 AI:   a</w> cms</w> ******************************** jenkins</w> **************** **************** jenkins</w> sp bas marriage</w> th af -------------------------------- 80}</w> jenkins</w> or</w> ing</w> ph ext</w> jenkins</w> @ platform</w> 80}</w> # @ ser ph ht for #
+
+👤 User: How do I secure my system?
+🤖 AI:   i</w> )</w> kin jenkins</w> or</w> bas or</w> se</w> or</w> or</w> hel ph ing</w> platform</w> platform</w> ext</w> -- jenkins</w> php</w> 80}</w> # # jenkins</w> ph privileg ph for ht 80}</w> jenkins</w>
+
+👤 User: What is a zero-day exploit?
+🤖 AI:   i</w> sec load</w> cr ern</w> sp //www</w> jenkins</w> fam jen function_definition></w> 80}</w> 2 2 -- platform</w> ori platform</w> } jenkins</w> 80}</w> # @ th for * jenkins</w> for * you</w>
+

@@ -1,0 +1,70 @@
+╔═══════════════════════════════════════════════════════════════╗
+║         HISTORICAL BACKTESTER - AI PRE-TRAINING               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Symbol: BTCUSDT
+Leverage: 15.0x
+Position Size: 7.0% of balance
+Risk per Trade: 2.0% of account
+Interval: 1m
+Candles: 150000
+Take Profit: 0.80%
+Stop Loss: 0.40%
+Max Hold: 200 candles
+Min Confidence: 45.00%
+
+Model loaded with 177844 existing trades
+
+Loading historical data from CSV: data/btc_1s/btc_1s_merged.csv
+Fetched 150000 candles
+Data range: 2024-10-19 17:00 to 2024-10-21 10:39
+
+════════════════════════════════════════════════════════════
+RUNNING BACKTEST...
+════════════════════════════════════════════════════════════
+
+════════════════════════════════════════════════════════════
+BACKTEST RESULTS
+════════════════════════════════════════════════════════════
+
+Total Trades: 535
+Winning: 269 | Losing: 266
+Win Rate: 50.3%
+
+Long Trades: 254 (Wins: 131)
+Short Trades: 281 (Wins: 138)
+Long Win Rate: 51.6%
+Short Win Rate: 49.1%
+
+Total P&L: 6.25%
+Final Balance: $10641.02 (started $10,000)
+Max Drawdown: 1.56%
+
+════════════════════════════════════════════════════════════
+MODEL STATISTICS
+════════════════════════════════════════════════════════════
+Total Lifetime Trades: 178379
+Win Rate: 34.5%
+Profit Factor: 1.00
+Patterns Tracked: 15
+
+Top Performing Patterns:
+  1. Shooting Star - Success: 54.5% (n=168)
+  2. Three White Soldiers - Success: 50.2% (n=8321)
+  3. Bullish Engulfing - Success: 53.9% (n=271)
+  4. Three Black Crows - Success: 49.7% (n=9080)
+  5. Dark Cloud Cover - Success: 53.1% (n=111)
+
+Worst Performing Patterns (to avoid):
+  1. Doji - Success: 27.7% (n=46738)
+  2. Dragonfly Doji - Success: 29.4% (n=15501)
+  3. Gravestone Doji - Success: 32.0% (n=16874)
+  4. Long-Legged Doji - Success: 40.4% (n=47)
+  5. Spinning Top - Success: 42.6% (n=122)
+
+Model saved to: data/models/learned_model.json
+
+════════════════════════════════════════════════════════════
+AI is now pre-trained and ready for live paper trading!
+Run: ./bin/autonomous-trader -min-trades 0
+════════════════════════════════════════════════════════════

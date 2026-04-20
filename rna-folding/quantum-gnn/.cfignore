@@ -1,0 +1,16 @@
+# Ignore for Cloudflare deployment
+data/
+bin/
+pkg/
+cmd/
+*.go
+*.mod
+*.sum
+*.json
+!public/**/*
+!functions/**/*
+checkpoints/
+metrics/
+*.tar.gz
+*.log
+.git/

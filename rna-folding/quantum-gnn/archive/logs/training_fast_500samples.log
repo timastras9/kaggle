@@ -1,0 +1,73 @@
+⚡ FAST MODE ENABLED: Using classical approximation (100x+ faster)
+╔═══════════════════════════════════════════╗
+║  Quantum Cybersecurity AI - Training      ║
+╚═══════════════════════════════════════════╝
+
+🔄 Epochs: 15
+📈 Learning Rate: 0.0100
+📁 Data: data/exploits/cyber_conversations.json
+💾 Metrics: metrics
+ℹ️  RAG: Disabled (use --rag to enable)
+
+📦 Loaded 500 conversation pairs
+🧠 Initializing Quantum Cybersecurity GNN...
+💾 Local metrics: metrics/train-1763274546.json
+📝 Training BPE tokenizer...
+✅ BPE tokenizer trained: 500 tokens (target: 500)
+📚 Vocabulary size: 500 tokens (BPE-based)
+🔨 Building conversation graphs with BPE tokenization...
+🚀 FAST MODE: Using classical approximation (100x+ faster)
+🔧 Initializing fast quantum embedding layer...
+🚀 Starting training...
+
+📊 Session ID: train-1763274546
+📈 View metrics: https://quantum-gnn-metrics.pages.dev/metrics?session=train-1763274546
+⏱️  Metrics interval: 300 seconds (smart batching enabled)
+
+2025/11/15 22:29:07 Epoch   0/15: Loss = 3.4644 (Best: 3.4644) LR = 0.00100 [Trained on 500 dialogs]
+2025/11/15 22:29:08    📊 Metrics submitted to dashboard (buffered 1 epochs)
+2025/11/15 22:29:09 Epoch   1/15: Loss = 2.9448 (Best: 2.9448) LR = 0.00280 [Trained on 500 dialogs]
+2025/11/15 22:29:09 Epoch   2/15: Loss = 2.9975 (Best: 2.9448) LR = 0.00460 [Trained on 500 dialogs]
+2025/11/15 22:29:10 Epoch   3/15: Loss = 3.0694 (Best: 2.9448) LR = 0.00640 [Trained on 500 dialogs]
+2025/11/15 22:29:11 Epoch   4/15: Loss = 3.1957 (Best: 2.9448) LR = 0.00820 [Trained on 500 dialogs]
+2025/11/15 22:29:11 Epoch   5/15: Loss = 3.3293 (Best: 2.9448) LR = 0.01000 [Trained on 500 dialogs]
+2025/11/15 22:29:12 Epoch   6/15: Loss = 3.3312 (Best: 2.9448) LR = 0.00976 [Trained on 500 dialogs]
+2025/11/15 22:29:13 Epoch   7/15: Loss = 3.3475 (Best: 2.9448) LR = 0.00905 [Trained on 500 dialogs]
+2025/11/15 22:29:13 Epoch   8/15: Loss = 3.1940 (Best: 2.9448) LR = 0.00796 [Trained on 500 dialogs]
+2025/11/15 22:29:14 Epoch   9/15: Loss = 3.0225 (Best: 2.9448) LR = 0.00658 [Trained on 500 dialogs]
+2025/11/15 22:29:15 Epoch  10/15: Loss = 2.9485 (Best: 2.9448) LR = 0.00505 [Trained on 500 dialogs]
+2025/11/15 22:29:16 Epoch  11/15: Loss = 2.8074 (Best: 2.8074) LR = 0.00352 [Trained on 500 dialogs]
+2025/11/15 22:29:16 Epoch  12/15: Loss = 2.7274 (Best: 2.7274) LR = 0.00214 [Trained on 500 dialogs]
+2025/11/15 22:29:17 Epoch  13/15: Loss = 2.6313 (Best: 2.6313) LR = 0.00105 [Trained on 500 dialogs]
+2025/11/15 22:29:18 Epoch  14/15: Loss = 2.5557 (Best: 2.5557) LR = 0.00034 [Trained on 500 dialogs]
+2025/11/15 22:29:26    📊 Metrics submitted to dashboard (buffered 1 epochs)
+
+✅ Training complete in 19.767913292s
+🎯 Final Loss: 2.5557
+
+🧪 Testing Cybersecurity Conversation Generation...
+
+👤 User: What is a buffer overflow?
+🤖 AI:   asp</w> ready</w> b</w> escalation</w> 2 at</w> ad ers</w> pag priv ad 1 pro ) local</w> ,</w> au ,</w> 2 catid</w> auth 2 catid</w> au _ det det det [PAD] [PAD]
+
+👤 User: How does SQL injection work?
+🤖 AI:   one</w> hed</w> b</w> byp cod priv vulnerability</w> 1 ,</w> ne -2 ,</w> at</w> au ties</w> ) lassi 2 catid</w> ,</w> au au 2 2 catid</w> -</w> catid</w> be</w> -</w> at</w>
+
+👤 User: Tell me about XSS vulnerabilities
+🤖 AI:   to</w> ad</w> -11 -2 [PAD] cod er</w> tr eb ,</w> ,</w> 2 ,</w> ties</w> ad au /</w> ) mon ad catid</w> be</w> det ad ,</w> [PAD] det auth all ad
+
+👤 User: How can I detect a DoS attack?
+🤖 AI:   to</w> and at</w> at</w> -2 -2 wor ne pro ,</w> 2, 2 1 nu 2 catid</w> 1 at</w> be</w> [PAD] ad au det _ be</w> ad ad ad 2006
+
+👤 User: What are Windows vulnerabilities?
+🤖 AI:   one</w> ess</w> asploit</w> qu escalation</w> ons</w> [START] 1 -2 local</w> ect</w> ad ,</w>, ties</w> ) ties</w> ad catid</w> au aspx</w> 2 auth catid</w> catid</w> be</w> _ at</w> -</w> catid</w>
+
+👤 User: Explain remote code execution
+🤖 AI:   to</w> rall ed</w> em by</w> and man o vulnerability</w> eb 2 forum</w> priv ,</w> au ad at</w> ) ,</w> ad aspx</w> ad ad 2 catid</w> [PAD] catid</w> be</w> be</w> -</w>
+
+👤 User: How do I secure my system?
+🤖 AI:   one</w> ad byp ad o pag 1 ,</w> 1 priv 1 au at</w> ties</w> ties</w> au 2 2 auth be</w> auth [PAD] ad be</w> be</w> [PAD] all be</w> 0 det
+
+👤 User: What is a zero-day exploit?
+🤖 AI:   asp</w> -11 [PAD] ad at</w> priv p</w> ad at</w> ect</w> local</w> ,</w> pro 1 /</w> au 1 au mon 2 ad at</w> ,</w> det ad _ catid</w> be</w> 0 be</w>
+

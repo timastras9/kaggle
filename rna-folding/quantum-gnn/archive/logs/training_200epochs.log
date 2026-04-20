@@ -1,0 +1,172 @@
+⚡ FAST MODE ENABLED: Using classical approximation (100x+ faster)
+╔═══════════════════════════════════════════╗
+║  Quantum Cybersecurity AI - Training      ║
+╚═══════════════════════════════════════════╝
+
+🔄 Epochs: 200
+📈 Learning Rate: 0.0005
+📁 Data: data/linux_cmd_dialogs.json
+💾 Metrics: metrics
+ℹ️  RAG: Disabled (use --rag to enable)
+
+📦 Loaded 807 conversation pairs
+🧠 Initializing Quantum Cybersecurity GNN...
+💾 Local metrics: metrics/train-1763278244.json
+📝 Training BPE tokenizer...
+✅ BPE tokenizer trained: 500 tokens (target: 500)
+📚 Vocabulary size: 500 tokens (BPE-based)
+🔨 Building conversation graphs with BPE tokenization...
+🚀 FAST MODE: Using classical approximation (100x+ faster)
+🔧 Initializing fast quantum embedding layer...
+🚀 Starting training...
+
+📊 Session ID: train-1763278244
+📈 View metrics: https://quantum-gnn-metrics.pages.dev/metrics?session=train-1763278244
+⏱️  Metrics interval: 300 seconds (smart batching enabled)
+
+📉 Using Cosine Annealing with Warmup (warmup=20 epochs)
+2025/11/15 23:30:45 Epoch   0/200: Loss = 5.5861 (Best: 5.5861) LR = 0.00005 [Trained on 807 dialogs]
+2025/11/15 23:30:46    📊 Metrics submitted to dashboard (buffered 1 epochs)
+2025/11/15 23:30:47 Epoch   1/200: Loss = 2.9506 (Best: 2.9506) LR = 0.00007 [Trained on 807 dialogs]
+2025/11/15 23:30:48 Epoch   2/200: Loss = 2.6379 (Best: 2.6379) LR = 0.00010 [Trained on 807 dialogs]
+2025/11/15 23:30:50 Epoch   3/200: Loss = 2.6059 (Best: 2.6059) LR = 0.00012 [Trained on 807 dialogs]
+2025/11/15 23:30:51 Epoch   4/200: Loss = 2.5678 (Best: 2.5678) LR = 0.00014 [Trained on 807 dialogs]
+2025/11/15 23:30:52 Epoch   5/200: Loss = 2.5202 (Best: 2.5202) LR = 0.00016 [Trained on 807 dialogs]
+2025/11/15 23:30:54 Epoch   6/200: Loss = 2.4865 (Best: 2.4865) LR = 0.00018 [Trained on 807 dialogs]
+2025/11/15 23:30:55 Epoch   7/200: Loss = 2.4381 (Best: 2.4381) LR = 0.00021 [Trained on 807 dialogs]
+2025/11/15 23:30:56 Epoch   8/200: Loss = 2.4118 (Best: 2.4118) LR = 0.00023 [Trained on 807 dialogs]
+2025/11/15 23:30:58 Epoch   9/200: Loss = 2.3799 (Best: 2.3799) LR = 0.00025 [Trained on 807 dialogs]
+2025/11/15 23:30:59 Epoch  10/200: Loss = 2.3571 (Best: 2.3571) LR = 0.00028 [Trained on 807 dialogs]
+2025/11/15 23:31:00 Epoch  11/200: Loss = 2.3445 (Best: 2.3445) LR = 0.00030 [Trained on 807 dialogs]
+2025/11/15 23:31:02 Epoch  12/200: Loss = 2.3539 (Best: 2.3445) LR = 0.00032 [Trained on 807 dialogs]
+2025/11/15 23:31:03 Epoch  13/200: Loss = 2.3346 (Best: 2.3346) LR = 0.00034 [Trained on 807 dialogs]
+2025/11/15 23:31:04 Epoch  14/200: Loss = 2.3336 (Best: 2.3336) LR = 0.00036 [Trained on 807 dialogs]
+2025/11/15 23:31:06 Epoch  15/200: Loss = 2.3348 (Best: 2.3336) LR = 0.00039 [Trained on 807 dialogs]
+2025/11/15 23:31:07 Epoch  16/200: Loss = 2.3345 (Best: 2.3336) LR = 0.00041 [Trained on 807 dialogs]
+2025/11/15 23:31:08 Epoch  17/200: Loss = 2.3288 (Best: 2.3288) LR = 0.00043 [Trained on 807 dialogs]
+2025/11/15 23:31:09 Epoch  18/200: Loss = 2.3381 (Best: 2.3288) LR = 0.00045 [Trained on 807 dialogs]
+2025/11/15 23:31:11 Epoch  19/200: Loss = 2.3311 (Best: 2.3288) LR = 0.00048 [Trained on 807 dialogs]
+2025/11/15 23:31:12 Epoch  20/200: Loss = 2.3241 (Best: 2.3241) LR = 0.00050 [Trained on 807 dialogs]
+2025/11/15 23:31:12 
+   [Test Generation]
+2025/11/15 23:31:12    Q: What is buffer overflow?
+2025/11/15 23:31:12    A: the</w> devi til</w> l du ma 256 limit</w> the</w> per tfacl</w> for install</w> the</w> rite</w>
+2025/11/15 23:31:12 
+2025/11/15 23:31:13 Epoch  21/200: Loss = 2.3322 (Best: 2.3241) LR = 0.00050 [Trained on 807 dialogs]
+2025/11/15 23:31:15 Epoch  22/200: Loss = 2.3299 (Best: 2.3241) LR = 0.00050 [Trained on 807 dialogs]
+2025/11/15 23:31:16 Epoch  23/200: Loss = 2.3183 (Best: 2.3183) LR = 0.00050 [Trained on 807 dialogs]
+2025/11/15 23:31:17 Epoch  24/200: Loss = 2.3007 (Best: 2.3007) LR = 0.00050 [Trained on 807 dialogs]
+2025/11/15 23:31:19 Epoch  25/200: Loss = 2.3201 (Best: 2.3007) LR = 0.00050 [Trained on 807 dialogs]
+2025/11/15 23:31:20 Epoch  26/200: Loss = 2.2999 (Best: 2.2999) LR = 0.00050 [Trained on 807 dialogs]
+2025/11/15 23:31:21 Epoch  27/200: Loss = 2.2967 (Best: 2.2967) LR = 0.00050 [Trained on 807 dialogs]
+2025/11/15 23:31:23 Epoch  28/200: Loss = 2.2985 (Best: 2.2967) LR = 0.00050 [Trained on 807 dialogs]
+2025/11/15 23:31:24 Epoch  29/200: Loss = 2.2832 (Best: 2.2832) LR = 0.00050 [Trained on 807 dialogs]
+2025/11/15 23:31:25 Epoch  30/200: Loss = 2.2977 (Best: 2.2832) LR = 0.00050 [Trained on 807 dialogs]
+2025/11/15 23:31:27 Epoch  31/200: Loss = 2.2969 (Best: 2.2832) LR = 0.00050 [Trained on 807 dialogs]
+2025/11/15 23:31:28 Epoch  32/200: Loss = 2.2894 (Best: 2.2832) LR = 0.00049 [Trained on 807 dialogs]
+2025/11/15 23:31:29 Epoch  33/200: Loss = 2.2904 (Best: 2.2832) LR = 0.00049 [Trained on 807 dialogs]
+2025/11/15 23:31:31 Epoch  34/200: Loss = 2.2927 (Best: 2.2832) LR = 0.00049 [Trained on 807 dialogs]
+2025/11/15 23:31:32 Epoch  35/200: Loss = 2.2814 (Best: 2.2814) LR = 0.00049 [Trained on 807 dialogs]
+2025/11/15 23:31:33 Epoch  36/200: Loss = 2.2933 (Best: 2.2814) LR = 0.00049 [Trained on 807 dialogs]
+2025/11/15 23:31:35 Epoch  37/200: Loss = 2.2768 (Best: 2.2768) LR = 0.00049 [Trained on 807 dialogs]
+2025/11/15 23:31:36 Epoch  38/200: Loss = 2.2874 (Best: 2.2768) LR = 0.00049 [Trained on 807 dialogs]
+2025/11/15 23:31:37 Epoch  39/200: Loss = 2.2757 (Best: 2.2757) LR = 0.00049 [Trained on 807 dialogs]
+2025/11/15 23:31:39 Epoch  40/200: Loss = 2.2700 (Best: 2.2700) LR = 0.00049 [Trained on 807 dialogs]
+2025/11/15 23:31:39 
+   [Test Generation]
+2025/11/15 23:31:39    Q: What is buffer overflow?
+2025/11/15 23:31:39    A: the</w> ect</w> the</w> i conver til</w> en un tu ten cont stic ba exit</w> acl</w>
+2025/11/15 23:31:39 
+2025/11/15 23:31:40 Epoch  41/200: Loss = 2.2801 (Best: 2.2700) LR = 0.00048 [Trained on 807 dialogs]
+2025/11/15 23:31:41 Epoch  42/200: Loss = 2.2911 (Best: 2.2700) LR = 0.00048 [Trained on 807 dialogs]
+2025/11/15 23:31:43 Epoch  43/200: Loss = 2.2771 (Best: 2.2700) LR = 0.00048 [Trained on 807 dialogs]
+2025/11/15 23:31:44 Epoch  44/200: Loss = 2.2820 (Best: 2.2700) LR = 0.00048 [Trained on 807 dialogs]
+2025/11/15 23:31:45 Epoch  45/200: Loss = 2.2743 (Best: 2.2700) LR = 0.00048 [Trained on 807 dialogs]
+2025/11/15 23:31:47 Epoch  46/200: Loss = 2.2720 (Best: 2.2700) LR = 0.00047 [Trained on 807 dialogs]
+2025/11/15 23:31:48 Epoch  47/200: Loss = 2.2712 (Best: 2.2700) LR = 0.00047 [Trained on 807 dialogs]
+2025/11/15 23:31:49 Epoch  48/200: Loss = 2.2664 (Best: 2.2664) LR = 0.00047 [Trained on 807 dialogs]
+2025/11/15 23:31:51 Epoch  49/200: Loss = 2.2656 (Best: 2.2656) LR = 0.00047 [Trained on 807 dialogs]
+2025/11/15 23:31:52 Epoch  50/200: Loss = 2.2678 (Best: 2.2656) LR = 0.00047 [Trained on 807 dialogs]
+2025/11/15 23:31:53 Epoch  51/200: Loss = 2.2709 (Best: 2.2656) LR = 0.00046 [Trained on 807 dialogs]
+2025/11/15 23:31:54 Epoch  52/200: Loss = 2.2579 (Best: 2.2579) LR = 0.00046 [Trained on 807 dialogs]
+2025/11/15 23:31:56 Epoch  53/200: Loss = 2.2678 (Best: 2.2579) LR = 0.00046 [Trained on 807 dialogs]
+2025/11/15 23:31:57 Epoch  54/200: Loss = 2.2698 (Best: 2.2579) LR = 0.00046 [Trained on 807 dialogs]
+2025/11/15 23:31:58 Epoch  55/200: Loss = 2.2595 (Best: 2.2579) LR = 0.00046 [Trained on 807 dialogs]
+2025/11/15 23:32:00 Epoch  56/200: Loss = 2.2628 (Best: 2.2579) LR = 0.00045 [Trained on 807 dialogs]
+2025/11/15 23:32:01 Epoch  57/200: Loss = 2.2611 (Best: 2.2579) LR = 0.00045 [Trained on 807 dialogs]
+2025/11/15 23:32:02 Epoch  58/200: Loss = 2.2561 (Best: 2.2561) LR = 0.00045 [Trained on 807 dialogs]
+2025/11/15 23:32:04 Epoch  59/200: Loss = 2.2592 (Best: 2.2561) LR = 0.00044 [Trained on 807 dialogs]
+2025/11/15 23:32:05 Epoch  60/200: Loss = 2.2651 (Best: 2.2561) LR = 0.00044 [Trained on 807 dialogs]
+2025/11/15 23:32:05 
+   [Test Generation]
+2025/11/15 23:32:05    Q: What is buffer overflow?
+2025/11/15 23:32:05    A: the</w> & in</w> ces n lp ell</w> network</w> d i exit</w>? encode</w> in</w> the</w>
+2025/11/15 23:32:05 
+2025/11/15 23:32:06 Epoch  61/200: Loss = 2.2589 (Best: 2.2561) LR = 0.00044 [Trained on 807 dialogs]
+2025/11/15 23:32:08 Epoch  62/200: Loss = 2.2590 (Best: 2.2561) LR = 0.00044 [Trained on 807 dialogs]
+2025/11/15 23:32:09 Epoch  63/200: Loss = 2.2544 (Best: 2.2544) LR = 0.00043 [Trained on 807 dialogs]
+2025/11/15 23:32:10 Epoch  64/200: Loss = 2.2513 (Best: 2.2513) LR = 0.00043 [Trained on 807 dialogs]
+2025/11/15 23:32:12 Epoch  65/200: Loss = 2.2554 (Best: 2.2513) LR = 0.00043 [Trained on 807 dialogs]
+2025/11/15 23:32:13 Epoch  66/200: Loss = 2.2541 (Best: 2.2513) LR = 0.00042 [Trained on 807 dialogs]
+2025/11/15 23:32:14 Epoch  67/200: Loss = 2.2510 (Best: 2.2510) LR = 0.00042 [Trained on 807 dialogs]
+2025/11/15 23:32:16 Epoch  68/200: Loss = 2.2524 (Best: 2.2510) LR = 0.00042 [Trained on 807 dialogs]
+2025/11/15 23:32:17 Epoch  69/200: Loss = 2.2501 (Best: 2.2501) LR = 0.00041 [Trained on 807 dialogs]
+2025/11/15 23:32:18 Epoch  70/200: Loss = 2.2557 (Best: 2.2501) LR = 0.00041 [Trained on 807 dialogs]
+2025/11/15 23:32:20 Epoch  71/200: Loss = 2.2599 (Best: 2.2501) LR = 0.00041 [Trained on 807 dialogs]
+2025/11/15 23:32:21 Epoch  72/200: Loss = 2.2464 (Best: 2.2464) LR = 0.00040 [Trained on 807 dialogs]
+2025/11/15 23:32:22 Epoch  73/200: Loss = 2.2544 (Best: 2.2464) LR = 0.00040 [Trained on 807 dialogs]
+2025/11/15 23:32:24 Epoch  74/200: Loss = 2.2428 (Best: 2.2428) LR = 0.00040 [Trained on 807 dialogs]
+2025/11/15 23:32:25 Epoch  75/200: Loss = 2.2486 (Best: 2.2428) LR = 0.00039 [Trained on 807 dialogs]
+2025/11/15 23:32:26 Epoch  76/200: Loss = 2.2545 (Best: 2.2428) LR = 0.00039 [Trained on 807 dialogs]
+2025/11/15 23:32:28 Epoch  77/200: Loss = 2.2544 (Best: 2.2428) LR = 0.00039 [Trained on 807 dialogs]
+2025/11/15 23:32:29 Epoch  78/200: Loss = 2.2496 (Best: 2.2428) LR = 0.00038 [Trained on 807 dialogs]
+2025/11/15 23:32:30 Epoch  79/200: Loss = 2.2465 (Best: 2.2428) LR = 0.00038 [Trained on 807 dialogs]
+2025/11/15 23:32:32 Epoch  80/200: Loss = 2.2357 (Best: 2.2357) LR = 0.00038 [Trained on 807 dialogs]
+2025/11/15 23:32:32 
+   [Test Generation]
+2025/11/15 23:32:32    Q: What is buffer overflow?
+2025/11/15 23:32:32    A: use</w> an/u the</w> d</w> the</w> ta al</w> the</w> ta the</w> n par ano the</w> 56
+2025/11/15 23:32:32 
+2025/11/15 23:32:33 Epoch  81/200: Loss = 2.2406 (Best: 2.2357) LR = 0.00037 [Trained on 807 dialogs]
+2025/11/15 23:32:34 Epoch  82/200: Loss = 2.2497 (Best: 2.2357) LR = 0.00037 [Trained on 807 dialogs]
+2025/11/15 23:32:36 Epoch  83/200: Loss = 2.2417 (Best: 2.2357) LR = 0.00036 [Trained on 807 dialogs]
+2025/11/15 23:32:37 Epoch  84/200: Loss = 2.2497 (Best: 2.2357) LR = 0.00036 [Trained on 807 dialogs]
+2025/11/15 23:32:38 Epoch  85/200: Loss = 2.2509 (Best: 2.2357) LR = 0.00036 [Trained on 807 dialogs]
+2025/11/15 23:32:40 Epoch  86/200: Loss = 2.2482 (Best: 2.2357) LR = 0.00035 [Trained on 807 dialogs]
+2025/11/15 23:32:41 Epoch  87/200: Loss = 2.2409 (Best: 2.2357) LR = 0.00035 [Trained on 807 dialogs]
+2025/11/15 23:32:42 Epoch  88/200: Loss = 2.2420 (Best: 2.2357) LR = 0.00035 [Trained on 807 dialogs]
+2025/11/15 23:32:44 Epoch  89/200: Loss = 2.2435 (Best: 2.2357) LR = 0.00034 [Trained on 807 dialogs]
+2025/11/15 23:32:45 Epoch  90/200: Loss = 2.2408 (Best: 2.2357) LR = 0.00034 [Trained on 807 dialogs]
+2025/11/15 23:32:46 Epoch  91/200: Loss = 2.2427 (Best: 2.2357) LR = 0.00033 [Trained on 807 dialogs]
+2025/11/15 23:32:48 Epoch  92/200: Loss = 2.2435 (Best: 2.2357) LR = 0.00033 [Trained on 807 dialogs]
+2025/11/15 23:32:49 Epoch  93/200: Loss = 2.2380 (Best: 2.2357) LR = 0.00032 [Trained on 807 dialogs]
+2025/11/15 23:32:50 Epoch  94/200: Loss = 2.2357 (Best: 2.2357) LR = 0.00032 [Trained on 807 dialogs]
+2025/11/15 23:32:52 Epoch  95/200: Loss = 2.2328 (Best: 2.2328) LR = 0.00032 [Trained on 807 dialogs]
+2025/11/15 23:32:53 Epoch  96/200: Loss = 2.2343 (Best: 2.2328) LR = 0.00031 [Trained on 807 dialogs]
+2025/11/15 23:32:54 Epoch  97/200: Loss = 2.2297 (Best: 2.2297) LR = 0.00031 [Trained on 807 dialogs]
+2025/11/15 23:32:56 Epoch  98/200: Loss = 2.2374 (Best: 2.2297) LR = 0.00030 [Trained on 807 dialogs]
+2025/11/15 23:32:57 Epoch  99/200: Loss = 2.2332 (Best: 2.2297) LR = 0.00030 [Trained on 807 dialogs]
+2025/11/15 23:32:58 Epoch 100/200: Loss = 2.2380 (Best: 2.2297) LR = 0.00030 [Trained on 807 dialogs]
+2025/11/15 23:32:59 
+   [Test Generation]
+2025/11/15 23:32:59    Q: What is buffer overflow?
+2025/11/15 23:32:59    A: the</w> t</w> ano explain</w> ta z cal ab perfor sort</w> sort</w> in pas fol print</w>
+2025/11/15 23:32:59 
+2025/11/15 23:33:00 Epoch 101/200: Loss = 2.2357 (Best: 2.2297) LR = 0.00029 [Trained on 807 dialogs]
+2025/11/15 23:33:01 Epoch 102/200: Loss = 2.2305 (Best: 2.2297) LR = 0.00029 [Trained on 807 dialogs]
+2025/11/15 23:33:02 Epoch 103/200: Loss = 2.2345 (Best: 2.2297) LR = 0.00028 [Trained on 807 dialogs]
+2025/11/15 23:33:04 Epoch 104/200: Loss = 2.2345 (Best: 2.2297) LR = 0.00028 [Trained on 807 dialogs]
+2025/11/15 23:33:05 Epoch 105/200: Loss = 2.2337 (Best: 2.2297) LR = 0.00027 [Trained on 807 dialogs]
+2025/11/15 23:33:07 Epoch 106/200: Loss = 2.2320 (Best: 2.2297) LR = 0.00027 [Trained on 807 dialogs]
+2025/11/15 23:33:08 Epoch 107/200: Loss = 2.2309 (Best: 2.2297) LR = 0.00027 [Trained on 807 dialogs]
+2025/11/15 23:33:09 Epoch 108/200: Loss = 2.2307 (Best: 2.2297) LR = 0.00026 [Trained on 807 dialogs]
+2025/11/15 23:33:11 Epoch 109/200: Loss = 2.2279 (Best: 2.2279) LR = 0.00026 [Trained on 807 dialogs]
+2025/11/15 23:33:12 Epoch 110/200: Loss = 2.2318 (Best: 2.2279) LR = 0.00025 [Trained on 807 dialogs]
+2025/11/15 23:33:13 Epoch 111/200: Loss = 2.2269 (Best: 2.2269) LR = 0.00025 [Trained on 807 dialogs]
+2025/11/15 23:33:15 Epoch 112/200: Loss = 2.2295 (Best: 2.2269) LR = 0.00024 [Trained on 807 dialogs]
+2025/11/15 23:33:16 Epoch 113/200: Loss = 2.2356 (Best: 2.2269) LR = 0.00024 [Trained on 807 dialogs]
+2025/11/15 23:33:17 Epoch 114/200: Loss = 2.2313 (Best: 2.2269) LR = 0.00024 [Trained on 807 dialogs]
+2025/11/15 23:33:19 Epoch 115/200: Loss = 2.2322 (Best: 2.2269) LR = 0.00023 [Trained on 807 dialogs]
+2025/11/15 23:33:20 Epoch 116/200: Loss = 2.2307 (Best: 2.2269) LR = 0.00023 [Trained on 807 dialogs]
+2025/11/15 23:33:21 Epoch 117/200: Loss = 2.2282 (Best: 2.2269) LR = 0.00022 [Trained on 807 dialogs]
+2025/11/15 23:33:23 Epoch 118/200: Loss = 2.2250 (Best: 2.2250) LR = 0.00022 [Trained on 807 dialogs]

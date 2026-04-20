@@ -1,0 +1,11 @@
+{
+  "api_key": "",
+  "api_secret": "",
+  "exchange": "binance",
+  "symbol": "BTCUSDT",
+  "interval": "5m",
+  "trade_amount": 100.0,
+  "min_confidence": 0.65,
+  "paper_trading": true,
+  "risk_reward": 2.0
+}

@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quantum GNN Training Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #0a0a1a;
+      color: #e0e0e0;
+      min-height: 100vh;
+    }
+    .header {
+      background: linear-gradient(135deg, #1a1a3e 0%, #0d0d2b 100%);
+      padding: 20px;
+      border-bottom: 2px solid #3366ff;
+    }
+    .header h1 {
+      margin: 0;
+      color: #66aaff;
+      font-size: 28px;
+      font-weight: 600;
+    }
+    .header p {
+      margin: 5px 0 0;
+      color: #888;
+      font-size: 14px;
+    }
+    .live-indicator {
+      display: inline-block;
+      background: #ff3366;
+      color: white;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      animation: pulse 2s infinite;
+      margin-left: 15px;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+    .container { max-width: 1400px; margin: 0 auto; padding: 20px; }
+    .grid { display: grid; grid-template-columns: 350px 1fr; gap: 20px; }
+    .card {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16162b 100%);
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #2a2a4a;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+    .card h2 {
+      margin: 0 0 15px;
+      color: #66aaff;
+      font-size: 18px;
+      font-weight: 500;
+    }
+    .session {
+      padding: 12px;
+      border: 1px solid #3a3a5a;
+      margin: 8px 0;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+      background: #12122a;
+    }
+    .session:hover {
+      background: #1a1a3a;
+      border-color: #3366ff;
+      transform: translateX(3px);
+    }
+    .session.active {
+      border-color: #3366ff;
+      background: #1a1a3a;
+      box-shadow: 0 0 15px rgba(51,102,255,0.3);
+    }
+    .session.running {
+      border-left: 4px solid #00ff88;
+    }
+    .session.completed {
+      border-left: 4px solid #3366ff;
+    }
+    .session-id { font-weight: 600; color: #fff; font-size: 14px; }
+    .session-meta { font-size: 11px; color: #888; margin-top: 5px; }
+    .session-stats {
+      display: flex;
+      gap: 15px;
+      margin-top: 8px;
+      font-size: 12px;
+    }
+    .stat {
+      background: #0a0a1a;
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+    .stat-value { color: #00ff88; font-weight: 600; }
+    .chart-container {
+      height: 350px;
+      background: #0d0d1a;
+      border-radius: 8px;
+      position: relative;
+      padding: 10px;
+    }
+    canvas { width: 100%; height: 100%; }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    .metric-card {
+      background: #12122a;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      border: 1px solid #2a2a4a;
+    }
+    .metric-value {
+      font-size: 28px;
+      font-weight: 700;
+      color: #00ff88;
+      margin: 5px 0;
+    }
+    .metric-label {
+      font-size: 11px;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .metric-card.highlight .metric-value { color: #ff6644; }
+    .training-config {
+      display: flex;
+      gap: 20px;
+      background: #0d0d1a;
+      padding: 12px 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .config-item { font-size: 12px; }
+    .config-label { color: #888; }
+    .config-item span:last-child { color: #66aaff; font-weight: 600; }
+    .session-status-badge {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-left: 10px;
+      text-transform: uppercase;
+    }
+    .session-status-badge.running {
+      background: #00ff88;
+      color: #000;
+    }
+    .session-status-badge.completed {
+      background: #3366ff;
+      color: #fff;
+    }
+    table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+    th {
+      background: #1a1a3a;
+      padding: 10px;
+      text-align: left;
+      font-size: 12px;
+      color: #66aaff;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    td {
+      padding: 8px 10px;
+      border-bottom: 1px solid #2a2a4a;
+      font-size: 13px;
+      font-family: 'Monaco', 'Consolas', monospace;
+    }
+    tr:hover { background: #1a1a2e; }
+    .epoch-table-container {
+      max-height: 300px;
+      overflow-y: auto;
+      background: #0d0d1a;
+      border-radius: 8px;
+    }
+    .loading { color: #666; font-style: italic; padding: 20px; text-align: center; }
+    .auto-refresh {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #1a1a3a;
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-size: 12px;
+      border: 1px solid #3a3a5a;
+    }
+    .refresh-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: #00ff88;
+      border-radius: 50%;
+      margin-right: 8px;
+      animation: blink 1s infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    .system-info {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    .info-card {
+      background: linear-gradient(135deg, #0d2847 0%, #0a1f3a 100%);
+      padding: 15px;
+      border-radius: 8px;
+      border: 1px solid #1a4a7a;
+    }
+    .info-title {
+      color: #66aaff;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+    .info-content {
+      color: #c0c0c0;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+    .info-content strong {
+      color: #fff;
+      font-size: 14px;
+    }
+    @media (max-width: 1024px) {
+      .grid { grid-template-columns: 1fr; }
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+      .system-info { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .system-info { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Quantum GNN Training Dashboard <span class="live-indicator">LIVE</span></h1>
+    <p>Real-time training metrics for Quantum Generative Neural Network - Cybersecurity AI Research</p>
+  </div>
+
+  <div class="container">
+    <div class="system-info">
+      <div class="info-card">
+        <div class="info-title">Architecture</div>
+        <div class="info-content">
+          <strong>Quantum Graph Neural Network</strong><br>
+          6 Qubits per Circuit | 200+ Quantum Circuits<br>
+          32-dim Embeddings | 2 Attention Heads | BPE Tokenization
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-title">Training Objective</div>
+        <div class="info-content">
+          <strong>Cybersecurity Conversation Generation</strong><br>
+          Learning to respond to security queries using quantum-enhanced<br>
+          pattern recognition and contextual understanding
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-title">Capabilities</div>
+        <div class="info-content">
+          <strong>Quantum-Enhanced NLP</strong><br>
+          Buffer Overflow Detection | SQL Injection Analysis<br>
+          XSS Vulnerability Assessment | Attack Pattern Recognition
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-title">Innovation</div>
+        <div class="info-content">
+          <strong>Hybrid Classical-Quantum Processing</strong><br>
+          Variational quantum circuits for feature embedding<br>
+          Momentum-based gradient descent with cosine annealing
+        </div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div>
+        <div class="card">
+          <h2>Training Sessions</h2>
+          <div id="sessions" class="loading">Loading sessions...</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="card" id="metrics-card" style="display:none;">
+          <h2>Session: <span id="session-id"></span> <span id="session-status" class="session-status-badge"></span></h2>
+
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-label">Current Epoch</div>
+              <div class="metric-value" id="current-epoch">-</div>
+            </div>
+            <div class="metric-card highlight">
+              <div class="metric-label">Current Loss</div>
+              <div class="metric-value" id="current-loss">-</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">Best Loss</div>
+              <div class="metric-value" id="best-loss">-</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">Improvement</div>
+              <div class="metric-value" id="improvement">-</div>
+            </div>
+          </div>
+
+          <div class="training-config" id="training-config">
+            <div class="config-item"><span class="config-label">Target Epochs:</span> <span id="config-epochs">-</span></div>
+            <div class="config-item"><span class="config-label">Learning Rate:</span> <span id="config-lr">-</span></div>
+            <div class="config-item"><span class="config-label">Training Dialogs:</span> <span id="config-dialogs">-</span></div>
+            <div class="config-item"><span class="config-label">Avg Time/Epoch:</span> <span id="config-time">-</span></div>
+          </div>
+
+          <h2>Dataset & Model Info</h2>
+          <div class="training-config" id="dataset-info">
+            <div class="config-item"><span class="config-label">Dataset:</span> <span id="config-dataset" style="word-break: break-all;">-</span></div>
+            <div class="config-item"><span class="config-label">Max Training Pairs:</span> <span id="config-max-pairs">-</span></div>
+            <div class="config-item"><span class="config-label">RAG Enabled:</span> <span id="config-rag">-</span></div>
+            <div class="config-item"><span class="config-label">Embedding Dim:</span> <span id="config-embed-dim">-</span></div>
+            <div class="config-item"><span class="config-label">Hidden Dim:</span> <span id="config-hidden-dim">-</span></div>
+            <div class="config-item"><span class="config-label">Num Layers:</span> <span id="config-num-layers">-</span></div>
+            <div class="config-item"><span class="config-label">Attention Heads:</span> <span id="config-num-heads">-</span></div>
+            <div class="config-item"><span class="config-label">Quantum Qubits:</span> <span id="config-num-qubits">-</span></div>
+          </div>
+
+          <h2>Loss Convergence</h2>
+          <div class="chart-container">
+            <canvas id="lossChart"></canvas>
+          </div>
+
+          <h2>Training History</h2>
+          <div class="epoch-table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Epoch</th>
+                  <th>Loss</th>
+                  <th>Best</th>
+                  <th>LR</th>
+                  <th>CPU %</th>
+                  <th>GPU %</th>
+                  <th>Memory</th>
+                </tr>
+              </thead>
+              <tbody id="epoch-data"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card" id="welcome-card">
+          <h2>Welcome</h2>
+          <p style="color:#888;">Select a training session from the left panel to view live metrics and training progress.</p>
+          <p style="color:#888; font-size: 13px;">This dashboard displays real-time quantum neural network training data including loss convergence, learning rate scheduling, and system resource utilization.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="auto-refresh">
+    <span class="refresh-dot"></span>Auto-refresh: <span id="countdown">5</span>s
+  </div>
+
+  <script>
+    const API_BASE = '/api/metrics';
+    let currentSessionId = null;
+    let refreshInterval = null;
+    let countdownInterval = null;
+    let countdown = 5;
+
+    async function loadSessions() {
+      try {
+        const res = await fetch(`${API_BASE}/list`);
+        const data = await res.json();
+
+        const container = document.getElementById('sessions');
+        if (!data.sessions || data.sessions.length === 0) {
+          container.innerHTML = '<p style="color:#666; text-align:center;">No sessions yet.<br><br>Start training to see live metrics.</p>';
+          return;
+        }
+
+        container.innerHTML = data.sessions.map(s => {
+          const statusClass = s.status || 'running';
+          const isActive = s.sessionId === currentSessionId ? 'active' : '';
+          return `
+            <div class="session ${statusClass} ${isActive}" onclick="loadSession('${s.sessionId}')">
+              <div class="session-id">${s.sessionId}</div>
+              <div class="session-meta">${new Date(s.startTime).toLocaleString()}</div>
+              <div class="session-stats">
+                <span class="stat">Status: <span class="stat-value">${s.status || 'running'}</span></span>
+                <span class="stat">Epochs: <span class="stat-value">${s.totalEpochs || 0}</span></span>
+              </div>
+            </div>
+          `;
+        }).join('');
+      } catch (err) {
+        document.getElementById('sessions').innerHTML = `<p style="color:#ff4444;">Error: ${err.message}</p>`;
+      }
+    }
+
+    async function loadSession(sessionId) {
+      currentSessionId = sessionId;
+
+      // Immediately show loading state
+      document.getElementById('welcome-card').style.display = 'none';
+      document.getElementById('metrics-card').style.display = 'block';
+      document.getElementById('session-id').textContent = sessionId;
+      document.getElementById('current-epoch').textContent = 'Loading...';
+      document.getElementById('current-loss').textContent = 'Loading...';
+      document.getElementById('best-loss').textContent = '...';
+      document.getElementById('improvement').textContent = '...';
+      document.getElementById('epoch-data').innerHTML = '<tr><td colspan="7" style="text-align:center;color:#888;">Loading...</td></tr>';
+
+      // Update session list immediately to show active state
+      const sessionElements = document.querySelectorAll('.session');
+      sessionElements.forEach(el => {
+        el.classList.remove('active');
+        if (el.onclick.toString().includes(sessionId)) {
+          el.classList.add('active');
+        }
+      });
+
+      try {
+        const res = await fetch(`${API_BASE}/${sessionId}`);
+        const data = await res.json();
+
+        // Update status badge
+        const status = data.session?.status || 'running';
+        const statusBadge = document.getElementById('session-status');
+        statusBadge.textContent = status;
+        statusBadge.className = `session-status-badge ${status}`;
+
+        if (data.epochs.length > 0) {
+          const lastEpoch = data.epochs[data.epochs.length - 1];
+          const firstLoss = data.epochs[0].loss;
+          const bestLoss = Math.min(...data.epochs.map(e => e.bestLoss || e.loss));
+          const improvement = ((firstLoss - bestLoss) / firstLoss * 100).toFixed(1);
+
+          document.getElementById('current-epoch').textContent = lastEpoch.epoch;
+          document.getElementById('current-loss').textContent = lastEpoch.loss.toFixed(4);
+          document.getElementById('best-loss').textContent = bestLoss.toFixed(4);
+          document.getElementById('improvement').textContent = improvement + '%';
+
+          // Update training config from session and epoch data
+          document.getElementById('config-epochs').textContent = data.session?.totalEpochs || lastEpoch.epoch + 1;
+          document.getElementById('config-lr').textContent = lastEpoch.learningRate.toFixed(6);
+          document.getElementById('config-dialogs').textContent = lastEpoch.dialogs || 100;
+
+          // Calculate average time per epoch if we have timestamps
+          if (data.epochs.length > 1) {
+            const first = new Date(data.epochs[0].timestamp);
+            const last = new Date(lastEpoch.timestamp);
+            const avgTime = (last - first) / data.epochs.length / 1000;
+            document.getElementById('config-time').textContent = avgTime.toFixed(1) + 's';
+          } else {
+            document.getElementById('config-time').textContent = '-';
+          }
+
+          // Update dataset and model info
+          if (data.session?.config) {
+            const cfg = data.session.config;
+            document.getElementById('config-dataset').textContent = cfg.data?.dataPath || '-';
+            document.getElementById('config-max-pairs').textContent = cfg.data?.maxPairs || '-';
+            document.getElementById('config-rag').textContent = cfg.data?.ragEnabled ? 'Yes' : 'No';
+            document.getElementById('config-embed-dim').textContent = cfg.model?.embeddingDim || '-';
+            document.getElementById('config-hidden-dim').textContent = cfg.model?.hiddenDim || '-';
+            document.getElementById('config-num-layers').textContent = cfg.model?.numLayers || '-';
+            document.getElementById('config-num-heads').textContent = cfg.model?.numHeads || '-';
+            document.getElementById('config-num-qubits').textContent = cfg.model?.numQubits || '-';
+          }
+
+          drawChart(data.epochs);
+
+          const tbody = document.getElementById('epoch-data');
+          tbody.innerHTML = data.epochs.slice().reverse().map(e => `
+            <tr>
+              <td>${e.epoch}</td>
+              <td>${e.loss.toFixed(4)}</td>
+              <td>${(e.bestLoss || e.loss).toFixed(4)}</td>
+              <td>${e.learningRate.toFixed(6)}</td>
+              <td>${e.cpuPercent || 0}%</td>
+              <td>${e.gpuPercent || 0}%</td>
+              <td>${(e.memoryMB || 0).toFixed(1)} MB</td>
+            </tr>
+          `).join('');
+        } else {
+          document.getElementById('current-epoch').textContent = '0';
+          document.getElementById('current-loss').textContent = 'Waiting...';
+          document.getElementById('best-loss').textContent = '-';
+          document.getElementById('improvement').textContent = '-';
+          document.getElementById('config-epochs').textContent = data.session?.totalEpochs || '-';
+          document.getElementById('config-lr').textContent = '-';
+          document.getElementById('config-dialogs').textContent = '-';
+          document.getElementById('config-time').textContent = '-';
+        }
+
+        loadSessions(); // Refresh session list to update active state
+      } catch (err) {
+        console.error('Error loading session:', err);
+      }
+    }
+
+    function drawChart(epochs) {
+      const canvas = document.getElementById('lossChart');
+      const ctx = canvas.getContext('2d');
+      const rect = canvas.parentElement.getBoundingClientRect();
+      canvas.width = rect.width - 20;
+      canvas.height = rect.height - 20;
+
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      if (epochs.length === 0) return;
+
+      const losses = epochs.map(e => e.loss);
+      const maxLoss = Math.max(...losses) * 1.1;
+      const minLoss = Math.min(...losses) * 0.9;
+      const range = maxLoss - minLoss || 1;
+
+      const padding = { top: 20, right: 20, bottom: 30, left: 50 };
+      const chartWidth = canvas.width - padding.left - padding.right;
+      const chartHeight = canvas.height - padding.top - padding.bottom;
+
+      // Grid lines
+      ctx.strokeStyle = '#2a2a4a';
+      ctx.lineWidth = 1;
+      for (let i = 0; i <= 5; i++) {
+        const y = padding.top + (i / 5) * chartHeight;
+        ctx.beginPath();
+        ctx.moveTo(padding.left, y);
+        ctx.lineTo(canvas.width - padding.right, y);
+        ctx.stroke();
+      }
+
+      // Draw loss line with gradient
+      const gradient = ctx.createLinearGradient(0, padding.top, 0, canvas.height - padding.bottom);
+      gradient.addColorStop(0, '#ff6644');
+      gradient.addColorStop(1, '#00ff88');
+
+      ctx.strokeStyle = '#ff6644';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+
+      epochs.forEach((e, i) => {
+        const x = padding.left + (i / (epochs.length - 1 || 1)) * chartWidth;
+        const y = padding.top + ((maxLoss - e.loss) / range) * chartHeight;
+
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      });
+      ctx.stroke();
+
+      // Draw points
+      ctx.fillStyle = '#ff6644';
+      epochs.forEach((e, i) => {
+        const x = padding.left + (i / (epochs.length - 1 || 1)) * chartWidth;
+        const y = padding.top + ((maxLoss - e.loss) / range) * chartHeight;
+        ctx.beginPath();
+        ctx.arc(x, y, 3, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      // Best loss line
+      const bestLoss = Math.min(...losses);
+      const bestY = padding.top + ((maxLoss - bestLoss) / range) * chartHeight;
+      ctx.strokeStyle = '#00ff88';
+      ctx.lineWidth = 1;
+      ctx.setLineDash([5, 5]);
+      ctx.beginPath();
+      ctx.moveTo(padding.left, bestY);
+      ctx.lineTo(canvas.width - padding.right, bestY);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Labels
+      ctx.fillStyle = '#888';
+      ctx.font = '11px Monaco, Consolas, monospace';
+      ctx.textAlign = 'right';
+      ctx.fillText(maxLoss.toFixed(2), padding.left - 5, padding.top + 10);
+      ctx.fillText(minLoss.toFixed(2), padding.left - 5, canvas.height - padding.bottom);
+      ctx.textAlign = 'center';
+      ctx.fillText('0', padding.left, canvas.height - 10);
+      ctx.fillText(epochs.length - 1, canvas.width - padding.right, canvas.height - 10);
+      ctx.fillText('Epoch', canvas.width / 2, canvas.height - 5);
+    }
+
+    function startAutoRefresh() {
+      countdown = 5;
+      document.getElementById('countdown').textContent = countdown;
+
+      countdownInterval = setInterval(() => {
+        countdown--;
+        document.getElementById('countdown').textContent = countdown;
+        if (countdown <= 0) countdown = 5;
+      }, 1000);
+
+      refreshInterval = setInterval(() => {
+        loadSessions();
+        if (currentSessionId) {
+          loadSession(currentSessionId);
+        }
+      }, 5000);
+    }
+
+    // Initialize
+    const urlParams = new URLSearchParams(window.location.search);
+    const sessionParam = urlParams.get('session');
+
+    loadSessions().then(() => {
+      if (sessionParam) {
+        loadSession(sessionParam);
+      }
+    });
+
+    startAutoRefresh();
+  </script>
+</body>
+</html>

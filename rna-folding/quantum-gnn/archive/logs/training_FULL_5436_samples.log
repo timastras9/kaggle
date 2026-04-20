@@ -1,0 +1,118 @@
+⚡ FAST MODE ENABLED: Using classical approximation (100x+ faster)
+╔═══════════════════════════════════════════╗
+║  Quantum Cybersecurity AI - Training      ║
+╚═══════════════════════════════════════════╝
+
+🔄 Epochs: 50
+📈 Learning Rate: 0.0100
+📁 Data: data/exploits/cyber_conversations.json
+💾 Metrics: metrics
+ℹ️  RAG: Disabled (use --rag to enable)
+
+📦 Loaded 5436 conversation pairs
+🧠 Initializing Quantum Cybersecurity GNN...
+💾 Local metrics: metrics/train-1763274726.json
+📝 Training BPE tokenizer...
+✅ BPE tokenizer trained: 500 tokens (target: 500)
+📚 Vocabulary size: 500 tokens (BPE-based)
+🔨 Building conversation graphs with BPE tokenization...
+🚀 FAST MODE: Using classical approximation (100x+ faster)
+🔧 Initializing fast quantum embedding layer...
+🚀 Starting training...
+
+📊 Session ID: train-1763274726
+📈 View metrics: https://quantum-gnn-metrics.pages.dev/metrics?session=train-1763274726
+⏱️  Metrics interval: 300 seconds (smart batching enabled)
+
+2025/11/15 22:32:13 Epoch   0/50: Loss = 2.8488 (Best: 2.8488) LR = 0.00100 [Trained on 5436 dialogs]
+2025/11/15 22:32:14    📊 Metrics submitted to dashboard (buffered 1 epochs)
+2025/11/15 22:32:18 Epoch   1/50: Loss = 2.8397 (Best: 2.8397) LR = 0.00280 [Trained on 5436 dialogs]
+2025/11/15 22:32:22 Epoch   2/50: Loss = 2.9568 (Best: 2.8397) LR = 0.00460 [Trained on 5436 dialogs]
+2025/11/15 22:32:26 Epoch   3/50: Loss = 3.1090 (Best: 2.8397) LR = 0.00640 [Trained on 5436 dialogs]
+2025/11/15 22:32:31 Epoch   4/50: Loss = 3.2599 (Best: 2.8397) LR = 0.00820 [Trained on 5436 dialogs]
+2025/11/15 22:32:35 Epoch   5/50: Loss = 3.3979 (Best: 2.8397) LR = 0.01000 [Trained on 5436 dialogs]
+2025/11/15 22:32:39 Epoch   6/50: Loss = 3.4154 (Best: 2.8397) LR = 0.00999 [Trained on 5436 dialogs]
+2025/11/15 22:32:44 Epoch   7/50: Loss = 3.4066 (Best: 2.8397) LR = 0.00995 [Trained on 5436 dialogs]
+2025/11/15 22:32:48 Epoch   8/50: Loss = 3.4077 (Best: 2.8397) LR = 0.00989 [Trained on 5436 dialogs]
+2025/11/15 22:32:52 Epoch   9/50: Loss = 3.4138 (Best: 2.8397) LR = 0.00981 [Trained on 5436 dialogs]
+2025/11/15 22:32:57 Epoch  10/50: Loss = 3.3809 (Best: 2.8397) LR = 0.00970 [Trained on 5436 dialogs]
+2025/11/15 22:33:01 Epoch  11/50: Loss = 3.3933 (Best: 2.8397) LR = 0.00957 [Trained on 5436 dialogs]
+2025/11/15 22:33:05 Epoch  12/50: Loss = 3.3590 (Best: 2.8397) LR = 0.00942 [Trained on 5436 dialogs]
+2025/11/15 22:33:10 Epoch  13/50: Loss = 3.3342 (Best: 2.8397) LR = 0.00925 [Trained on 5436 dialogs]
+2025/11/15 22:33:14 Epoch  14/50: Loss = 3.3264 (Best: 2.8397) LR = 0.00905 [Trained on 5436 dialogs]
+2025/11/15 22:33:19 Epoch  15/50: Loss = 3.2892 (Best: 2.8397) LR = 0.00884 [Trained on 5436 dialogs]
+2025/11/15 22:33:23 Epoch  16/50: Loss = 3.3203 (Best: 2.8397) LR = 0.00861 [Trained on 5436 dialogs]
+2025/11/15 22:33:27 Epoch  17/50: Loss = 3.2659 (Best: 2.8397) LR = 0.00836 [Trained on 5436 dialogs]
+2025/11/15 22:33:32 Epoch  18/50: Loss = 3.2180 (Best: 2.8397) LR = 0.00810 [Trained on 5436 dialogs]
+2025/11/15 22:33:36 Epoch  19/50: Loss = 3.2157 (Best: 2.8397) LR = 0.00782 [Trained on 5436 dialogs]
+2025/11/15 22:33:41 Epoch  20/50: Loss = 3.2192 (Best: 2.8397) LR = 0.00753 [Trained on 5436 dialogs]
+2025/11/15 22:33:41 
+   [Test Generation]
+2025/11/15 22:33:41    Q: What is buffer overflow?
+2025/11/15 22:33:41    A: asp</w> d samsung</w> f samsung</w> webapps</w> one</w> xready</w> er un fi demonstrated</w> arch systems</w> v
+2025/11/15 22:33:41 
+2025/11/15 22:33:45 Epoch  21/50: Loss = 3.1741 (Best: 2.8397) LR = 0.00722 [Trained on 5436 dialogs]
+2025/11/15 22:33:49 Epoch  22/50: Loss = 3.1393 (Best: 2.8397) LR = 0.00690 [Trained on 5436 dialogs]
+2025/11/15 22:33:54 Epoch  23/50: Loss = 3.1024 (Best: 2.8397) LR = 0.00658 [Trained on 5436 dialogs]
+2025/11/15 22:33:58 Epoch  24/50: Loss = 3.0974 (Best: 2.8397) LR = 0.00625 [Trained on 5436 dialogs]
+2025/11/15 22:34:03 Epoch  25/50: Loss = 3.0826 (Best: 2.8397) LR = 0.00591 [Trained on 5436 dialogs]
+2025/11/15 22:34:07 Epoch  26/50: Loss = 3.0172 (Best: 2.8397) LR = 0.00557 [Trained on 5436 dialogs]
+2025/11/15 22:34:11 Epoch  27/50: Loss = 2.9897 (Best: 2.8397) LR = 0.00522 [Trained on 5436 dialogs]
+2025/11/15 22:34:16 Epoch  28/50: Loss = 2.9630 (Best: 2.8397) LR = 0.00488 [Trained on 5436 dialogs]
+2025/11/15 22:34:20 Epoch  29/50: Loss = 2.9520 (Best: 2.8397) LR = 0.00453 [Trained on 5436 dialogs]
+2025/11/15 22:34:25 Epoch  30/50: Loss = 2.9215 (Best: 2.8397) LR = 0.00419 [Trained on 5436 dialogs]
+2025/11/15 22:34:29 Epoch  31/50: Loss = 2.8965 (Best: 2.8397) LR = 0.00385 [Trained on 5436 dialogs]
+2025/11/15 22:34:33 Epoch  32/50: Loss = 2.8577 (Best: 2.8397) LR = 0.00352 [Trained on 5436 dialogs]
+2025/11/15 22:34:38 Epoch  33/50: Loss = 2.8555 (Best: 2.8397) LR = 0.00320 [Trained on 5436 dialogs]
+2025/11/15 22:34:42 Epoch  34/50: Loss = 2.8263 (Best: 2.8263) LR = 0.00288 [Trained on 5436 dialogs]
+2025/11/15 22:34:47 Epoch  35/50: Loss = 2.7980 (Best: 2.7980) LR = 0.00258 [Trained on 5436 dialogs]
+2025/11/15 22:34:51 Epoch  36/50: Loss = 2.7717 (Best: 2.7717) LR = 0.00228 [Trained on 5436 dialogs]
+2025/11/15 22:34:56 Epoch  37/50: Loss = 2.7517 (Best: 2.7517) LR = 0.00200 [Trained on 5436 dialogs]
+2025/11/15 22:35:00 Epoch  38/50: Loss = 2.7342 (Best: 2.7342) LR = 0.00174 [Trained on 5436 dialogs]
+2025/11/15 22:35:04 Epoch  39/50: Loss = 2.7100 (Best: 2.7100) LR = 0.00149 [Trained on 5436 dialogs]
+2025/11/15 22:35:09 Epoch  40/50: Loss = 2.6925 (Best: 2.6925) LR = 0.00126 [Trained on 5436 dialogs]
+2025/11/15 22:35:09 
+   [Test Generation]
+2025/11/15 22:35:09    Q: What is buffer overflow?
+2025/11/15 22:35:09    A: a</w> x an blo overf 200 ac a</w> blo ac ca tell</w> tell</w> tell</w> pro</w>
+2025/11/15 22:35:09 
+2025/11/15 22:35:13 Epoch  41/50: Loss = 2.6834 (Best: 2.6834) LR = 0.00105 [Trained on 5436 dialogs]
+2025/11/15 22:35:18 Epoch  42/50: Loss = 2.6653 (Best: 2.6653) LR = 0.00085 [Trained on 5436 dialogs]
+2025/11/15 22:35:22 Epoch  43/50: Loss = 2.6566 (Best: 2.6566) LR = 0.00068 [Trained on 5436 dialogs]
+2025/11/15 22:35:27 Epoch  44/50: Loss = 2.6464 (Best: 2.6464) LR = 0.00053 [Trained on 5436 dialogs]
+2025/11/15 22:35:31 Epoch  45/50: Loss = 2.6351 (Best: 2.6351) LR = 0.00040 [Trained on 5436 dialogs]
+2025/11/15 22:35:35 Epoch  46/50: Loss = 2.6278 (Best: 2.6278) LR = 0.00029 [Trained on 5436 dialogs]
+2025/11/15 22:35:40 Epoch  47/50: Loss = 2.6233 (Best: 2.6233) LR = 0.00021 [Trained on 5436 dialogs]
+2025/11/15 22:35:44 Epoch  48/50: Loss = 2.6189 (Best: 2.6189) LR = 0.00015 [Trained on 5436 dialogs]
+2025/11/15 22:35:48 Epoch  49/50: Loss = 2.6161 (Best: 2.6161) LR = 0.00011 [Trained on 5436 dialogs]
+2025/11/15 22:36:18    📊 Metrics submitted to dashboard (buffered 1 epochs)
+
+✅ Training complete in 4m9.954532917s
+🎯 Final Loss: 2.6161
+
+🧪 Testing Cybersecurity Conversation Generation...
+
+👤 User: What is a buffer overflow?
+🤖 AI:   one</w> plo dm m an blind</w> m cross > ec den ner or ec rary</w> 6 asp</w> or 6 / cross (</w> [PAD] ca ca samsung</w> ca (</w> samsung</w> samsung</w>
+
+👤 User: How does SQL injection work?
+🤖 AI:   a</w> -12 samsung</w> fi dm chan ner ner > ec ner rary</w> den con wor ner aix</w> / or jec / [PAD] jec ca buffer</w> (</w> ulti rary</w> ne [UNK]
+
+👤 User: Tell me about XSS vulnerabilities
+🤖 AI:   one</w> us .</w> m arch > google</w> chan google</w> google</w> samsung</w> google</w> > samsung</w> > wor ec [PAD] or / or 6 [PAD] do 6 6 6 rary</w> 6 adm
+
+👤 User: How can I detect a DoS attack?
+🤖 AI:   a</w> arch pro > blind</w> cross 6 ess</w> samsung</w> ec rary</w> ne wor or / samsung</w> ibm</w> cross or jec do search has</w> ca (</w> rary</w> 9-0 [UNK] samsung</w> samsung</w>
+
+👤 User: What are Windows vulnerabilities?
+🤖 AI:   one</w> datab dm fi car pro blind</w> 6</w> ner 6 den den ner ile wor ne con ibm</w> asp</w> ec cross / has</w> / ca ca ca 6 rary</w> 9-0
+
+👤 User: Explain remote code execution
+🤖 AI:   a</w> ac datab 3 samsung</w> arch car blind</w> buffer</w> chan abili den > rary</w> samsung</w> ec or samsung</w> aix</w> asp</w> jec [PAD] jec jec has</w> ca ca buffer</w> rary</w> [UNK]
+
+👤 User: How do I secure my system?
+🤖 AI:   one</w> fi pro google</w> m 6 ai den ess</w> > wor rary</w> wor rary</w> asp</w> ibm</w> asp</w> 6 [PAD] has</w> jec / has</w> search samsung</w> samsung</w> ulti 6 con con
+
+👤 User: What is a zero-day exploit?
+🤖 AI:   one</w> samsung</w> arch m man google</w> 6</w> samsung</w> samsung</w> car > con or ibm</w> blind</w> ner / ec 6 6 [PAD] 6 it</w> (</w> has</w> 6 (</w> ulti ulti con
+

@@ -1,0 +1,343 @@
+Using device: mps
+Pre-computing features...
+Processing:   0%|          | 0/55 [00:00<?, ?it/s]Processing: 100%|██████████| 55/55 [00:00<00:00, 8656.16it/s]
+Loaded 55 samples
+Train: 44, Val: 11
+Model parameters: 4,355,233
+
+======================================================================
+PHASE 1: Learning Sequential Distances (1D Backbone)
+Teaching the model backbone geometry: adjacent nucleotide distances
+======================================================================
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):   9%|▉         | 1/11 [00:00<00:03,  3.01it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:01,  6.87it/s]Phase 1 (1D Sequential):  45%|████▌     | 5/11 [00:00<00:00,  7.34it/s]Phase 1 (1D Sequential):  55%|█████▍    | 6/11 [00:00<00:00,  7.19it/s]Phase 1 (1D Sequential):  91%|█████████ | 10/11 [00:00<00:00, 14.23it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:01<00:00, 10.79it/s]
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/transformer.py:467: UserWarning: The operator 'aten::_nested_tensor_from_mask_left_aligned' is not currently supported on the MPS backend and will fall back to run on the CPU. This may have performance implications. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/mps/MPSFallback.mm:15.)
+  ) and not torch._nested_tensor_from_mask_left_aligned(
+Epoch 1/60 | Train: 5.7049 | Val: 5.6149 | LR: 5.00e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 32.78it/s]Phase 1 (1D Sequential):  82%|████████▏ | 9/11 [00:00<00:00, 38.81it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 37.77it/s]
+Epoch 2/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.99e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 32.81it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 31.99it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 31.55it/s]
+Epoch 3/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.97e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 31.73it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 31.11it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 29.45it/s]
+Epoch 4/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.95e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 26.31it/s]Phase 1 (1D Sequential):  55%|█████▍    | 6/11 [00:00<00:00, 27.42it/s]Phase 1 (1D Sequential):  82%|████████▏ | 9/11 [00:00<00:00, 28.28it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 28.32it/s]
+Epoch 5/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.92e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 33.69it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 33.22it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 32.73it/s]
+Epoch 6/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.88e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 29.73it/s]Phase 1 (1D Sequential):  64%|██████▎   | 7/11 [00:00<00:00, 27.56it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 28.27it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 28.29it/s]
+Epoch 7/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.84e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 28.63it/s]Phase 1 (1D Sequential):  64%|██████▎   | 7/11 [00:00<00:00, 31.53it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 32.63it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 32.06it/s]
+Epoch 8/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.79e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 29.90it/s]Phase 1 (1D Sequential):  55%|█████▍    | 6/11 [00:00<00:00, 29.75it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 35.76it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.23it/s]
+Epoch 9/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.73e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 36.94it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 32.96it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 33.68it/s]
+Epoch 10/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.67e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  45%|████▌     | 5/11 [00:00<00:00, 39.97it/s]Phase 1 (1D Sequential):  82%|████████▏ | 9/11 [00:00<00:00, 36.67it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.30it/s]
+Epoch 11/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.60e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  45%|████▌     | 5/11 [00:00<00:00, 42.64it/s]Phase 1 (1D Sequential):  91%|█████████ | 10/11 [00:00<00:00, 38.60it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 38.40it/s]
+Epoch 12/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.53e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 28.00it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 36.77it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 37.08it/s]
+Epoch 13/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.45e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 33.97it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 30.07it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 33.12it/s]
+Epoch 14/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.36e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 39.65it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 36.91it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 33.84it/s]
+Epoch 15/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.28e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  45%|████▌     | 5/11 [00:00<00:00, 43.03it/s]Phase 1 (1D Sequential):  91%|█████████ | 10/11 [00:00<00:00, 39.64it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 39.20it/s]
+Epoch 16/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.18e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 29.94it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 37.57it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 37.59it/s]
+Epoch 17/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.08e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 30.70it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 32.90it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.54it/s]
+Epoch 18/60 | Train: 5.7049 | Val: 5.6149 | LR: 3.98e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 39.23it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 33.11it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 32.26it/s]
+Epoch 19/60 | Train: 5.7049 | Val: 5.6149 | LR: 3.87e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 25.64it/s]Phase 1 (1D Sequential):  55%|█████▍    | 6/11 [00:00<00:00, 27.25it/s]Phase 1 (1D Sequential):  91%|█████████ | 10/11 [00:00<00:00, 29.63it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 29.28it/s]
+Epoch 20/60 | Train: 5.7049 | Val: 5.6149 | LR: 3.76e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 33.27it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 29.89it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 29.16it/s]
+Epoch 21/60 | Train: 5.7049 | Val: 5.6149 | LR: 3.65e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 26.80it/s]Phase 1 (1D Sequential):  55%|█████▍    | 6/11 [00:00<00:00, 28.36it/s]Phase 1 (1D Sequential):  91%|█████████ | 10/11 [00:00<00:00, 31.09it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 30.59it/s]
+Epoch 22/60 | Train: 5.7049 | Val: 5.6149 | LR: 3.53e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 34.82it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 32.73it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 33.10it/s]
+Epoch 23/60 | Train: 5.7049 | Val: 5.6149 | LR: 3.41e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 27.33it/s]Phase 1 (1D Sequential):  64%|██████▎   | 7/11 [00:00<00:00, 29.68it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 31.51it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 30.79it/s]
+Epoch 24/60 | Train: 5.7049 | Val: 5.6149 | LR: 3.29e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 33.51it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 34.70it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.99it/s]
+Epoch 25/60 | Train: 5.7049 | Val: 5.6149 | LR: 3.17e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 31.91it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 32.47it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 27.13it/s]
+Epoch 26/60 | Train: 5.7049 | Val: 5.6149 | LR: 3.04e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 38.09it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 37.60it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 33.34it/s]
+Epoch 27/60 | Train: 5.7049 | Val: 5.6149 | LR: 2.91e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 33.53it/s]Phase 1 (1D Sequential):  82%|████████▏ | 9/11 [00:00<00:00, 37.68it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 37.28it/s]
+Epoch 28/60 | Train: 5.7049 | Val: 5.6149 | LR: 2.78e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 27.29it/s]Phase 1 (1D Sequential):  55%|█████▍    | 6/11 [00:00<00:00, 27.92it/s]Phase 1 (1D Sequential):  82%|████████▏ | 9/11 [00:00<00:00, 27.63it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 28.11it/s]
+Epoch 29/60 | Train: 5.7049 | Val: 5.6149 | LR: 2.65e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 26.64it/s]Phase 1 (1D Sequential):  64%|██████▎   | 7/11 [00:00<00:00, 29.58it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 31.86it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 30.95it/s]
+Epoch 30/60 | Train: 5.7049 | Val: 5.6149 | LR: 2.52e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 36.88it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 34.33it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 32.66it/s]
+Epoch 31/60 | Train: 5.7049 | Val: 5.6149 | LR: 2.40e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 28.75it/s]Phase 1 (1D Sequential):  64%|██████▎   | 7/11 [00:00<00:00, 34.66it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.95it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.27it/s]
+Epoch 32/60 | Train: 5.7049 | Val: 5.6149 | LR: 2.27e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 26.56it/s]Phase 1 (1D Sequential):  55%|█████▍    | 6/11 [00:00<00:00, 26.95it/s]Phase 1 (1D Sequential):  82%|████████▏ | 9/11 [00:00<00:00, 28.09it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 27.98it/s]
+Epoch 33/60 | Train: 5.7049 | Val: 5.6149 | LR: 2.14e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 27.79it/s]Phase 1 (1D Sequential):  64%|██████▎   | 7/11 [00:00<00:00, 32.00it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 35.42it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.03it/s]
+Epoch 34/60 | Train: 5.7049 | Val: 5.6149 | LR: 2.01e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 33.68it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 29.93it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 33.09it/s]
+Epoch 35/60 | Train: 5.7049 | Val: 5.6149 | LR: 1.88e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 39.08it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 34.96it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 33.31it/s]
+Epoch 36/60 | Train: 5.7049 | Val: 5.6149 | LR: 1.76e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 32.98it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 32.53it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 32.57it/s]
+Epoch 37/60 | Train: 5.7049 | Val: 5.6149 | LR: 1.64e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 32.04it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 32.10it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 30.96it/s]
+Epoch 38/60 | Train: 5.7049 | Val: 5.6149 | LR: 1.52e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 37.24it/s]Phase 1 (1D Sequential):  82%|████████▏ | 9/11 [00:00<00:00, 39.24it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 38.78it/s]
+Epoch 39/60 | Train: 5.7049 | Val: 5.6149 | LR: 1.40e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 28.84it/s]Phase 1 (1D Sequential):  64%|██████▎   | 7/11 [00:00<00:00, 30.42it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 32.39it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 31.71it/s]
+Epoch 40/60 | Train: 5.7049 | Val: 5.6149 | LR: 1.29e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 33.29it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 34.66it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.97it/s]
+Epoch 41/60 | Train: 5.7049 | Val: 5.6149 | LR: 1.18e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 37.71it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 34.66it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.40it/s]
+Epoch 42/60 | Train: 5.7049 | Val: 5.6149 | LR: 1.07e-05
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 29.02it/s]Phase 1 (1D Sequential):  64%|██████▎   | 7/11 [00:00<00:00, 31.57it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 31.52it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 31.30it/s]
+Epoch 43/60 | Train: 5.7049 | Val: 5.6149 | LR: 9.67e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 29.32it/s]Phase 1 (1D Sequential):  64%|██████▎   | 7/11 [00:00<00:00, 30.60it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 29.95it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 29.99it/s]
+Epoch 44/60 | Train: 5.7049 | Val: 5.6149 | LR: 8.69e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 24.70it/s]Phase 1 (1D Sequential):  55%|█████▍    | 6/11 [00:00<00:00, 26.96it/s]Phase 1 (1D Sequential):  91%|█████████ | 10/11 [00:00<00:00, 28.35it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 28.30it/s]
+Epoch 45/60 | Train: 5.7049 | Val: 5.6149 | LR: 7.75e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 32.96it/s]Phase 1 (1D Sequential):  82%|████████▏ | 9/11 [00:00<00:00, 37.91it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 37.71it/s]
+Epoch 46/60 | Train: 5.7049 | Val: 5.6149 | LR: 6.86e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 32.19it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 34.82it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 35.97it/s]
+Epoch 47/60 | Train: 5.7049 | Val: 5.6149 | LR: 6.02e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 37.13it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 31.26it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.49it/s]
+Epoch 48/60 | Train: 5.7049 | Val: 5.6149 | LR: 5.23e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  45%|████▌     | 5/11 [00:00<00:00, 40.43it/s]Phase 1 (1D Sequential):  91%|█████████ | 10/11 [00:00<00:00, 34.11it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.57it/s]
+Epoch 49/60 | Train: 5.7049 | Val: 5.6149 | LR: 4.49e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 27.21it/s]Phase 1 (1D Sequential):  55%|█████▍    | 6/11 [00:00<00:00, 28.64it/s]Phase 1 (1D Sequential):  82%|████████▏ | 9/11 [00:00<00:00, 28.45it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 29.13it/s]
+Epoch 50/60 | Train: 5.7049 | Val: 5.6149 | LR: 3.82e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 30.72it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 28.58it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 28.45it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 28.69it/s]
+Epoch 51/60 | Train: 5.7049 | Val: 5.6149 | LR: 3.20e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 30.48it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 29.43it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 31.09it/s]
+Epoch 52/60 | Train: 5.7049 | Val: 5.6149 | LR: 2.64e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 38.71it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 36.90it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 36.30it/s]
+Epoch 53/60 | Train: 5.7049 | Val: 5.6149 | LR: 2.14e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 29.12it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 37.09it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 37.21it/s]
+Epoch 54/60 | Train: 5.7049 | Val: 5.6149 | LR: 1.71e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 39.83it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 37.56it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.43it/s]
+Epoch 55/60 | Train: 5.7049 | Val: 5.6149 | LR: 1.34e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 34.64it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 37.57it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 37.67it/s]
+Epoch 56/60 | Train: 5.7049 | Val: 5.6149 | LR: 1.04e-06
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 28.86it/s]Phase 1 (1D Sequential):  82%|████████▏ | 9/11 [00:00<00:00, 36.30it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 36.12it/s]
+Epoch 57/60 | Train: 5.7049 | Val: 5.6149 | LR: 8.05e-07
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 35.37it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 31.03it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 32.19it/s]
+Epoch 58/60 | Train: 5.7049 | Val: 5.6149 | LR: 6.36e-07
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  27%|██▋       | 3/11 [00:00<00:00, 28.07it/s]Phase 1 (1D Sequential):  64%|██████▎   | 7/11 [00:00<00:00, 32.58it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 34.87it/s]
+Epoch 59/60 | Train: 5.7049 | Val: 5.6149 | LR: 5.34e-07
+Phase 1 (1D Sequential):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1 (1D Sequential):  36%|███▋      | 4/11 [00:00<00:00, 36.22it/s]Phase 1 (1D Sequential):  73%|███████▎  | 8/11 [00:00<00:00, 32.02it/s]Phase 1 (1D Sequential): 100%|██████████| 11/11 [00:00<00:00, 31.75it/s]
+Epoch 60/60 | Train: 5.7049 | Val: 5.6149 | LR: 5.00e-07
+Phase 1 complete. Best val loss: 5.6149
+
+======================================================================
+PHASE 1B: Learning Local Distances (within window)
+Teaching the model local structure: distances within 5-10 residues
+======================================================================
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 22.22it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 25.98it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 28.95it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 27.89it/s]
+Epoch 1/60 | Train: 8.4987 | Val: 8.3892 | LR: 5.00e-05 | window: 3
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 30.29it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 28.03it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 30.11it/s]
+Epoch 2/60 | Train: 8.4987 | Val: 8.3892 | LR: 4.99e-05 | window: 3
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 36.62it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 35.79it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 34.86it/s]
+Epoch 3/60 | Train: 8.4987 | Val: 8.3892 | LR: 4.97e-05 | window: 3
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 26.13it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 34.57it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 33.60it/s]
+Epoch 4/60 | Train: 8.4987 | Val: 8.3892 | LR: 4.95e-05 | window: 3
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 27.42it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 24.98it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 30.04it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 29.41it/s]
+Epoch 5/60 | Train: 8.4987 | Val: 8.3892 | LR: 4.92e-05 | window: 3
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 25.51it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 26.73it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 30.91it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 29.79it/s]
+Epoch 6/60 | Train: 10.3079 | Val: 10.1971 | LR: 4.88e-05 | window: 4
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 29.22it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 25.49it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 24.91it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 25.47it/s]
+Epoch 7/60 | Train: 10.3079 | Val: 10.1971 | LR: 4.84e-05 | window: 4
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 26.64it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 28.36it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 28.05it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 27.25it/s]
+Epoch 8/60 | Train: 10.3079 | Val: 10.1971 | LR: 4.79e-05 | window: 4
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 24.12it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 31.69it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 33.92it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 32.44it/s]
+Epoch 9/60 | Train: 10.3079 | Val: 10.1971 | LR: 4.73e-05 | window: 4
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 28.96it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 27.69it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 24.75it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 25.82it/s]
+Epoch 10/60 | Train: 10.3079 | Val: 10.1971 | LR: 4.67e-05 | window: 4
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 26.72it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 29.64it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 27.81it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 27.62it/s]
+Epoch 11/60 | Train: 11.7921 | Val: 11.6759 | LR: 4.60e-05 | window: 5
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 26.51it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 33.37it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 34.18it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 33.24it/s]
+Epoch 12/60 | Train: 11.7921 | Val: 11.6759 | LR: 4.53e-05 | window: 5
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 26.09it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 27.03it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 32.16it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 31.04it/s]
+Epoch 13/60 | Train: 11.7921 | Val: 11.6759 | LR: 4.45e-05 | window: 5
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 32.52it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 25.74it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 26.39it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 26.80it/s]
+Epoch 14/60 | Train: 11.7921 | Val: 11.6759 | LR: 4.36e-05 | window: 5
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 24.34it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 24.61it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 29.91it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 28.94it/s]
+Epoch 15/60 | Train: 11.7921 | Val: 11.6759 | LR: 4.28e-05 | window: 5
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 24.65it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 22.84it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 24.96it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 25.90it/s]
+Epoch 16/60 | Train: 12.9824 | Val: 12.8472 | LR: 4.18e-05 | window: 6
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 32.83it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 29.44it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 31.47it/s]
+Epoch 17/60 | Train: 12.9824 | Val: 12.8472 | LR: 4.08e-05 | window: 6
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 32.00it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 26.51it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 29.54it/s]
+Epoch 18/60 | Train: 12.9824 | Val: 12.8472 | LR: 3.98e-05 | window: 6
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 33.16it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 29.57it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 27.85it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 28.64it/s]
+Epoch 19/60 | Train: 12.9824 | Val: 12.8472 | LR: 3.87e-05 | window: 6
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 23.90it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 24.86it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 23.37it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 22.82it/s]
+Epoch 20/60 | Train: 12.9824 | Val: 12.8472 | LR: 3.76e-05 | window: 6
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 27.03it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 31.60it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 24.32it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 25.49it/s]
+Epoch 21/60 | Train: 13.9194 | Val: 13.7472 | LR: 3.65e-05 | window: 7
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 35.55it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 34.17it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 30.81it/s]
+Epoch 22/60 | Train: 13.9194 | Val: 13.7472 | LR: 3.53e-05 | window: 7
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 22.43it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 23.74it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 25.63it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 25.63it/s]
+Epoch 23/60 | Train: 13.9194 | Val: 13.7472 | LR: 3.41e-05 | window: 7
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 26.71it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 26.73it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 24.15it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 24.23it/s]
+Epoch 24/60 | Train: 13.9194 | Val: 13.7472 | LR: 3.29e-05 | window: 7
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 26.71it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 32.24it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 32.34it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 31.76it/s]
+Epoch 25/60 | Train: 13.9194 | Val: 13.7472 | LR: 3.17e-05 | window: 7
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  18%|█▊        | 2/11 [00:00<00:00, 17.16it/s]Phase 1b (1D Local):  45%|████▌     | 5/11 [00:00<00:00, 22.25it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 28.05it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 27.10it/s]
+Epoch 26/60 | Train: 14.6431 | Val: 14.4133 | LR: 3.04e-05 | window: 8
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 23.46it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 21.85it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 27.77it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 26.88it/s]
+Epoch 27/60 | Train: 14.6431 | Val: 14.4133 | LR: 2.91e-05 | window: 8
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 31.90it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 26.24it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 24.97it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 25.81it/s]
+Epoch 28/60 | Train: 14.6431 | Val: 14.4133 | LR: 2.78e-05 | window: 8
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 35.58it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 29.55it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 29.04it/s]
+Epoch 29/60 | Train: 14.6431 | Val: 14.4133 | LR: 2.65e-05 | window: 8
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 34.38it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 29.24it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 28.29it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 29.01it/s]
+Epoch 30/60 | Train: 14.6431 | Val: 14.4133 | LR: 2.52e-05 | window: 8
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 25.89it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 24.91it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 25.32it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 26.80it/s]
+Epoch 31/60 | Train: 15.1818 | Val: 14.8737 | LR: 2.40e-05 | window: 9
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 29.76it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 25.78it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 24.28it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 24.17it/s]
+Epoch 32/60 | Train: 15.1818 | Val: 14.8737 | LR: 2.27e-05 | window: 9
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 23.29it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 24.61it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 24.74it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 24.43it/s]
+Epoch 33/60 | Train: 15.1818 | Val: 14.8737 | LR: 2.14e-05 | window: 9
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 27.67it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 33.08it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 35.32it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 34.15it/s]
+Epoch 34/60 | Train: 15.1818 | Val: 14.8737 | LR: 2.01e-05 | window: 9
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 35.46it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 30.02it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 29.52it/s]
+Epoch 35/60 | Train: 15.1818 | Val: 14.8737 | LR: 1.88e-05 | window: 9
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 27.02it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 27.28it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 23.78it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 25.95it/s]
+Epoch 36/60 | Train: 15.5412 | Val: 15.1316 | LR: 1.76e-05 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 36.60it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 31.52it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 30.21it/s]
+Epoch 37/60 | Train: 15.5412 | Val: 15.1316 | LR: 1.64e-05 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 32.93it/s]Phase 1b (1D Local):  73%|███████▎  | 8/11 [00:00<00:00, 31.06it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 27.13it/s]
+Epoch 38/60 | Train: 15.5412 | Val: 15.1316 | LR: 1.52e-05 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 29.38it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 31.79it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 31.66it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 31.47it/s]
+Epoch 39/60 | Train: 15.5412 | Val: 15.1316 | LR: 1.40e-05 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  18%|█▊        | 2/11 [00:00<00:00, 19.53it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 27.32it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 29.78it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 29.04it/s]
+Epoch 40/60 | Train: 15.5412 | Val: 15.1316 | LR: 1.29e-05 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 23.39it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 23.96it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 25.60it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 25.53it/s]
+Epoch 41/60 | Train: 15.5412 | Val: 15.1316 | LR: 1.18e-05 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 26.38it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 24.32it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 24.03it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 24.42it/s]
+Epoch 42/60 | Train: 15.5412 | Val: 15.1316 | LR: 1.07e-05 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 23.92it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 22.08it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 23.39it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 23.71it/s]
+Epoch 43/60 | Train: 15.5412 | Val: 15.1316 | LR: 9.67e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 25.32it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 26.06it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 24.54it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 24.31it/s]
+Epoch 44/60 | Train: 15.5412 | Val: 15.1316 | LR: 8.69e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  36%|███▋      | 4/11 [00:00<00:00, 29.73it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 28.83it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 28.71it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 28.90it/s]
+Epoch 45/60 | Train: 15.5412 | Val: 15.1316 | LR: 7.75e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 27.91it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 28.16it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 25.48it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 25.61it/s]
+Epoch 46/60 | Train: 15.5412 | Val: 15.1316 | LR: 6.86e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 25.00it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 29.08it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 29.32it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 28.86it/s]
+Epoch 47/60 | Train: 15.5412 | Val: 15.1316 | LR: 6.02e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 26.75it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 32.12it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 31.60it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 31.20it/s]
+Epoch 48/60 | Train: 15.5412 | Val: 15.1316 | LR: 5.23e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 22.20it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 24.47it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 28.26it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 27.50it/s]
+Epoch 49/60 | Train: 15.5412 | Val: 15.1316 | LR: 4.49e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 28.45it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 27.35it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 30.28it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 29.65it/s]
+Epoch 50/60 | Train: 15.5412 | Val: 15.1316 | LR: 3.82e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 24.23it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 24.79it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 25.32it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 24.53it/s]
+Epoch 51/60 | Train: 15.5412 | Val: 15.1316 | LR: 3.20e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  18%|█▊        | 2/11 [00:00<00:00, 18.26it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 28.25it/s]Phase 1b (1D Local):  91%|█████████ | 10/11 [00:00<00:00, 30.92it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 29.07it/s]
+Epoch 52/60 | Train: 15.5412 | Val: 15.1316 | LR: 2.64e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  18%|█▊        | 2/11 [00:00<00:00, 19.14it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 27.86it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 28.52it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 27.70it/s]
+Epoch 53/60 | Train: 15.5412 | Val: 15.1316 | LR: 2.14e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 28.89it/s]Phase 1b (1D Local):  64%|██████▎   | 7/11 [00:00<00:00, 33.43it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 31.15it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 31.29it/s]
+Epoch 54/60 | Train: 15.5412 | Val: 15.1316 | LR: 1.71e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 22.76it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 24.42it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 26.49it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 26.58it/s]
+Epoch 55/60 | Train: 15.5412 | Val: 15.1316 | LR: 1.34e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 25.00it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 26.07it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 25.51it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 24.94it/s]
+Epoch 56/60 | Train: 15.5412 | Val: 15.1316 | LR: 1.04e-06 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 20.33it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 23.13it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 24.54it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 24.38it/s]
+Epoch 57/60 | Train: 15.5412 | Val: 15.1316 | LR: 8.05e-07 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 28.83it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 24.71it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 23.68it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 24.42it/s]
+Epoch 58/60 | Train: 15.5412 | Val: 15.1316 | LR: 6.36e-07 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 22.95it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 24.67it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 25.50it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 24.70it/s]
+Epoch 59/60 | Train: 15.5412 | Val: 15.1316 | LR: 5.34e-07 | window: 10
+Phase 1b (1D Local):   0%|          | 0/11 [00:00<?, ?it/s]Phase 1b (1D Local):  27%|██▋       | 3/11 [00:00<00:00, 24.09it/s]Phase 1b (1D Local):  55%|█████▍    | 6/11 [00:00<00:00, 22.92it/s]Phase 1b (1D Local):  82%|████████▏ | 9/11 [00:00<00:00, 22.85it/s]Phase 1b (1D Local): 100%|██████████| 11/11 [00:00<00:00, 23.37it/s]
+Epoch 60/60 | Train: 15.5412 | Val: 15.1316 | LR: 5.00e-07 | window: 10
+Phase 1B complete. Best val loss: 8.3892
+
+======================================================================
+PHASE 2: Learning Full Pairwise Distances (2D Matrix)
+Teaching the model all distance relationships with triangle inequality
+======================================================================
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):   9%|▉         | 1/11 [00:00<00:01,  9.84it/s]Phase 2 (2D Distances):  27%|██▋       | 3/11 [00:00<00:00, 15.56it/s]Phase 2 (2D Distances):  55%|█████▍    | 6/11 [00:00<00:00, 18.95it/s]Phase 2 (2D Distances):  82%|████████▏ | 9/11 [00:00<00:00, 19.96it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 19.22it/s]
+Epoch 1/100 | Train: 18.4811 | Val: 16.2011 | LR: 4.97e-05 | tri_w: 0.010
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  27%|██▋       | 3/11 [00:00<00:00, 28.87it/s]Phase 2 (2D Distances):  64%|██████▎   | 7/11 [00:00<00:00, 30.49it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 31.69it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 31.22it/s]
+Epoch 2/100 | Train: 18.0421 | Val: 16.2011 | LR: 4.88e-05 | tri_w: 0.015
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  36%|███▋      | 4/11 [00:00<00:00, 32.90it/s]Phase 2 (2D Distances):  73%|███████▎  | 8/11 [00:00<00:00, 33.21it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 33.42it/s]
+Epoch 3/100 | Train: 18.4531 | Val: 16.2011 | LR: 4.73e-05 | tri_w: 0.020
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  27%|██▋       | 3/11 [00:00<00:00, 29.92it/s]Phase 2 (2D Distances):  73%|███████▎  | 8/11 [00:00<00:00, 37.29it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 35.49it/s]
+Epoch 4/100 | Train: 18.0781 | Val: 16.2011 | LR: 4.53e-05 | tri_w: 0.025
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  27%|██▋       | 3/11 [00:00<00:00, 28.53it/s]Phase 2 (2D Distances):  55%|█████▍    | 6/11 [00:00<00:00, 28.74it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 35.50it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 33.70it/s]
+Epoch 5/100 | Train: 18.7337 | Val: 16.2011 | LR: 4.28e-05 | tri_w: 0.030
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  36%|███▋      | 4/11 [00:00<00:00, 35.24it/s]Phase 2 (2D Distances):  73%|███████▎  | 8/11 [00:00<00:00, 29.82it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 30.18it/s]
+Epoch 6/100 | Train: 18.6637 | Val: 16.2011 | LR: 3.98e-05 | tri_w: 0.035
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  27%|██▋       | 3/11 [00:00<00:00, 27.99it/s]Phase 2 (2D Distances):  64%|██████▎   | 7/11 [00:00<00:00, 30.02it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 32.98it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 31.97it/s]
+Epoch 7/100 | Train: 18.5970 | Val: 16.2011 | LR: 3.65e-05 | tri_w: 0.040
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  36%|███▋      | 4/11 [00:00<00:00, 31.50it/s]Phase 2 (2D Distances):  73%|███████▎  | 8/11 [00:00<00:00, 29.74it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 28.12it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 28.73it/s]
+Epoch 8/100 | Train: 18.3147 | Val: 16.2011 | LR: 3.29e-05 | tri_w: 0.045
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  36%|███▋      | 4/11 [00:00<00:00, 33.60it/s]Phase 2 (2D Distances):  73%|███████▎  | 8/11 [00:00<00:00, 35.35it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 34.54it/s]
+Epoch 9/100 | Train: 18.3372 | Val: 16.2011 | LR: 2.91e-05 | tri_w: 0.050
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  36%|███▋      | 4/11 [00:00<00:00, 31.31it/s]Phase 2 (2D Distances):  73%|███████▎  | 8/11 [00:00<00:00, 34.03it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 34.04it/s]
+Epoch 10/100 | Train: 18.2020 | Val: 16.2011 | LR: 2.53e-05 | tri_w: 0.055
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  27%|██▋       | 3/11 [00:00<00:00, 25.55it/s]Phase 2 (2D Distances):  64%|██████▎   | 7/11 [00:00<00:00, 31.00it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 32.49it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 31.52it/s]
+Epoch 11/100 | Train: 17.5867 | Val: 16.2011 | LR: 2.14e-05 | tri_w: 0.060
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  27%|██▋       | 3/11 [00:00<00:00, 28.02it/s]Phase 2 (2D Distances):  55%|█████▍    | 6/11 [00:00<00:00, 27.78it/s]Phase 2 (2D Distances):  82%|████████▏ | 9/11 [00:00<00:00, 28.31it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 27.93it/s]
+Epoch 12/100 | Train: 17.9983 | Val: 16.2011 | LR: 1.76e-05 | tri_w: 0.065
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  27%|██▋       | 3/11 [00:00<00:00, 25.91it/s]Phase 2 (2D Distances):  55%|█████▍    | 6/11 [00:00<00:00, 26.60it/s]Phase 2 (2D Distances):  82%|████████▏ | 9/11 [00:00<00:00, 27.58it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 28.30it/s]
+Epoch 13/100 | Train: 18.9552 | Val: 16.2011 | LR: 1.40e-05 | tri_w: 0.070
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  36%|███▋      | 4/11 [00:00<00:00, 31.20it/s]Phase 2 (2D Distances):  73%|███████▎  | 8/11 [00:00<00:00, 29.80it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 30.58it/s]
+Epoch 14/100 | Train: 18.3348 | Val: 16.2011 | LR: 1.07e-05 | tri_w: 0.075
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  36%|███▋      | 4/11 [00:00<00:00, 38.19it/s]Phase 2 (2D Distances):  73%|███████▎  | 8/11 [00:00<00:00, 35.20it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 36.57it/s]
+Epoch 15/100 | Train: 18.2101 | Val: 16.2011 | LR: 7.75e-06 | tri_w: 0.080
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  36%|███▋      | 4/11 [00:00<00:00, 29.89it/s]Phase 2 (2D Distances):  73%|███████▎  | 8/11 [00:00<00:00, 33.27it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 33.39it/s]
+Epoch 16/100 | Train: 17.9723 | Val: 16.2011 | LR: 5.23e-06 | tri_w: 0.085
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  27%|██▋       | 3/11 [00:00<00:00, 29.97it/s]Phase 2 (2D Distances):  64%|██████▎   | 7/11 [00:00<00:00, 31.50it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 32.48it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 32.08it/s]
+Epoch 17/100 | Train: 18.2955 | Val: 16.2011 | LR: 3.20e-06 | tri_w: 0.090
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  36%|███▋      | 4/11 [00:00<00:00, 32.48it/s]Phase 2 (2D Distances):  73%|███████▎  | 8/11 [00:00<00:00, 33.78it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 31.68it/s]
+Epoch 18/100 | Train: 18.0962 | Val: 16.2011 | LR: 1.71e-06 | tri_w: 0.095
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  27%|██▋       | 3/11 [00:00<00:00, 28.04it/s]Phase 2 (2D Distances):  64%|██████▎   | 7/11 [00:00<00:00, 31.28it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 35.14it/s]
+Epoch 19/100 | Train: 18.3249 | Val: 16.2011 | LR: 8.05e-07 | tri_w: 0.100
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  36%|███▋      | 4/11 [00:00<00:00, 39.66it/s]Phase 2 (2D Distances):  73%|███████▎  | 8/11 [00:00<00:00, 33.50it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 32.90it/s]
+Epoch 20/100 | Train: 18.1864 | Val: 16.2011 | LR: 5.00e-05 | tri_w: 0.100
+Phase 2 (2D Distances):   0%|          | 0/11 [00:00<?, ?it/s]Phase 2 (2D Distances):  45%|████▌     | 5/11 [00:00<00:00, 40.91it/s]Phase 2 (2D Distances):  91%|█████████ | 10/11 [00:00<00:00, 36.64it/s]Phase 2 (2D Distances): 100%|██████████| 11/11 [00:00<00:00, 37.20it/s]
+Epoch 21/100 | Train: 18.6730 | Val: 16.2011 | LR: 4.99e-05 | tri_w: 0.100
+Early stopping at epoch 21
+Phase 2 complete. Best val loss: 16.2011
+
+======================================================================
+PHASE 3: Learning 3D Coordinate Refinement
+Teaching the model to refine MDS coordinates using RMSD loss
+======================================================================
+Model parameters with refiner: 4,405,412
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: aten::linalg_svd: an autograd kernel was not registered to the Autograd key(s) but we are trying to backprop through it. This may lead to silently incorrect behavior. This behavior is deprecated and will be removed in a future version of PyTorch. If your operator is differentiable, please ensure you have registered an autograd kernel to the correct Autograd key (e.g. DispatchKey::Autograd, DispatchKey::CompositeImplicitAutograd). If your operator is not differentiable, or to squash this warning and use the previous behavior, please register torch::CppFunction::makeFallthrough() to DispatchKey::Autograd. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/autograd_not_implemented_fallback.cpp:71.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+Phase 3 (3D Coordinates):   9%|▉         | 1/11 [00:00<00:01,  7.95it/s]Phase 3 (3D Coordinates):  18%|█▊        | 2/11 [00:00<00:01,  8.86it/s]Phase 3 (3D Coordinates):  45%|████▌     | 5/11 [00:00<00:00, 14.55it/s]Phase 3 (3D Coordinates):  73%|███████▎  | 8/11 [00:00<00:00, 18.07it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 20.09it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 17.28it/s]
+Epoch 1/50 | Train: 15.7720 | Val: 14.3143 | LR: 2.50e-05
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]Phase 3 (3D Coordinates):  27%|██▋       | 3/11 [00:00<00:00, 24.45it/s]Phase 3 (3D Coordinates):  55%|█████▍    | 6/11 [00:00<00:00, 24.38it/s]Phase 3 (3D Coordinates):  82%|████████▏ | 9/11 [00:00<00:00, 23.56it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 23.44it/s]
+Epoch 2/50 | Train: 15.6298 | Val: 14.2542 | LR: 2.49e-05
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]Phase 3 (3D Coordinates):  27%|██▋       | 3/11 [00:00<00:00, 23.94it/s]Phase 3 (3D Coordinates):  55%|█████▍    | 6/11 [00:00<00:00, 26.63it/s]Phase 3 (3D Coordinates):  82%|████████▏ | 9/11 [00:00<00:00, 26.52it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 25.10it/s]
+Epoch 3/50 | Train: 15.9947 | Val: 14.1858 | LR: 2.48e-05
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]Phase 3 (3D Coordinates):  27%|██▋       | 3/11 [00:00<00:00, 23.95it/s]Phase 3 (3D Coordinates):  55%|█████▍    | 6/11 [00:00<00:00, 26.27it/s]Phase 3 (3D Coordinates):  82%|████████▏ | 9/11 [00:00<00:00, 25.24it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 24.29it/s]
+Epoch 4/50 | Train: 15.8664 | Val: 13.9555 | LR: 2.46e-05
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]Phase 3 (3D Coordinates):  27%|██▋       | 3/11 [00:00<00:00, 25.15it/s]Phase 3 (3D Coordinates):  55%|█████▍    | 6/11 [00:00<00:00, 27.16it/s]Phase 3 (3D Coordinates):  82%|████████▏ | 9/11 [00:00<00:00, 24.97it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 24.49it/s]
+Epoch 5/50 | Train: 15.1383 | Val: 13.6287 | LR: 2.44e-05
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]Phase 3 (3D Coordinates):  27%|██▋       | 3/11 [00:00<00:00, 25.03it/s]Phase 3 (3D Coordinates):  55%|█████▍    | 6/11 [00:00<00:00, 26.87it/s]Phase 3 (3D Coordinates):  82%|████████▏ | 9/11 [00:00<00:00, 26.37it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 25.35it/s]
+Epoch 6/50 | Train: 14.7077 | Val: 13.1329 | LR: 2.41e-05
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]Phase 3 (3D Coordinates):  27%|██▋       | 3/11 [00:00<00:00, 28.95it/s]Phase 3 (3D Coordinates):  55%|█████▍    | 6/11 [00:00<00:00, 24.14it/s]Phase 3 (3D Coordinates):  82%|████████▏ | 9/11 [00:00<00:00, 25.73it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 26.08it/s]
+Epoch 7/50 | Train: 14.2001 | Val: 12.5668 | LR: 2.38e-05
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]Phase 3 (3D Coordinates):  18%|█▊        | 2/11 [00:00<00:00, 19.29it/s]Phase 3 (3D Coordinates):  45%|████▌     | 5/11 [00:00<00:00, 25.08it/s]Phase 3 (3D Coordinates):  73%|███████▎  | 8/11 [00:00<00:00, 26.38it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 24.75it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 24.64it/s]
+Epoch 8/50 | Train: 14.0174 | Val: 11.8034 | LR: 2.35e-05
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]Phase 3 (3D Coordinates):  27%|██▋       | 3/11 [00:00<00:00, 24.76it/s]Phase 3 (3D Coordinates):  55%|█████▍    | 6/11 [00:00<00:00, 26.81it/s]Phase 3 (3D Coordinates):  82%|████████▏ | 9/11 [00:00<00:00, 25.91it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 25.33it/s]
+Epoch 9/50 | Train: 13.4206 | Val: 11.2020 | LR: 2.31e-05
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]Phase 3 (3D Coordinates):  27%|██▋       | 3/11 [00:00<00:00, 24.62it/s]Phase 3 (3D Coordinates):  55%|█████▍    | 6/11 [00:00<00:00, 23.33it/s]Phase 3 (3D Coordinates):  82%|████████▏ | 9/11 [00:00<00:00, 24.71it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 25.21it/s]
+Epoch 10/50 | Train: 12.4895 | Val: 10.6739 | LR: 2.27e-05
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]Phase 3 (3D Coordinates):  27%|██▋       | 3/11 [00:00<00:00, 21.43it/s]Phase 3 (3D Coordinates):  55%|█████▍    | 6/11 [00:00<00:00, 25.08it/s]Phase 3 (3D Coordinates):  82%|████████▏ | 9/11 [00:00<00:00, 27.10it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 25.84it/s]
+Epoch 11/50 | Train: 11.9026 | Val: 10.1239 | LR: 2.22e-05
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]Phase 3 (3D Coordinates):  27%|██▋       | 3/11 [00:00<00:00, 21.21it/s]Phase 3 (3D Coordinates):  55%|█████▍    | 6/11 [00:00<00:00, 21.76it/s]Phase 3 (3D Coordinates):  82%|████████▏ | 9/11 [00:00<00:00, 21.44it/s]Phase 3 (3D Coordinates): 100%|██████████| 11/11 [00:00<00:00, 21.85it/s]
+Epoch 12/50 | Train: 11.0713 | Val: 9.7810 | LR: 2.17e-05
+Phase 3 (3D Coordinates):   0%|          | 0/11 [00:00<?, ?it/s]/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

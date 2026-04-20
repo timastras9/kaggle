@@ -1,0 +1,218 @@
+{
+  "sessionId": "train-1763274468",
+  "startTime": "2025-11-15T22:27:48.97814-08:00",
+  "status": "running",
+  "config": {
+    "model": {
+      "vocabSize": 0,
+      "embeddingDim": 32,
+      "hiddenDim": 32,
+      "numLayers": 2,
+      "numHeads": 2,
+      "numQubits": 6
+    },
+    "training": {
+      "epochs": 15,
+      "learningRate": 0.01,
+      "batchSize": 1,
+      "warmupEpochs": 1,
+      "useGpu": false
+    },
+    "data": {
+      "dataPath": "data/exploits/final_cyber_training.json",
+      "maxPairs": 123,
+      "ragEnabled": false
+    },
+    "system": {
+      "os": "darwin",
+      "cpuCores": 12,
+      "gpuAvailable": false,
+      "goVersion": "go1.25.1"
+    }
+  },
+  "metrics": [
+    {
+      "epoch": 0,
+      "loss": 2.502128140104256,
+      "bestLoss": 2.502128140104256,
+      "learningRate": 0.001,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:27:52.047179-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 100.7,
+      "memoryMB": 125.78375244140625,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 1,
+      "loss": 1.6961434429230904,
+      "bestLoss": 1.6961434429230904,
+      "learningRate": 0.0028000000000000004,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:27:54.092871-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 100.9,
+      "memoryMB": 114.31947326660156,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 2,
+      "loss": 1.4891129189132284,
+      "bestLoss": 1.4891129189132284,
+      "learningRate": 0.0046,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:27:55.452501-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 99.1,
+      "memoryMB": 102.32112121582031,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 3,
+      "loss": 1.395857190780229,
+      "bestLoss": 1.395857190780229,
+      "learningRate": 0.0064,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:27:56.802548-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 97.1,
+      "memoryMB": 90.33912658691406,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 4,
+      "loss": 1.5301663024200591,
+      "bestLoss": 1.395857190780229,
+      "learningRate": 0.008199999999999999,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:27:58.156075-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 97.4,
+      "memoryMB": 78.32330322265625,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 5,
+      "loss": 1.4745660260453486,
+      "bestLoss": 1.395857190780229,
+      "learningRate": 0.01,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:27:59.517821-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 99,
+      "memoryMB": 130.66838836669922,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 6,
+      "loss": 1.4554512534401916,
+      "bestLoss": 1.395857190780229,
+      "learningRate": 0.009757729755661011,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:28:00.880138-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 98.9,
+      "memoryMB": 118.72169494628906,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 7,
+      "loss": 1.519335547252309,
+      "bestLoss": 1.395857190780229,
+      "learningRate": 0.00905463412215599,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:28:02.245348-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 100.9,
+      "memoryMB": 106.51419067382812,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 8,
+      "loss": 1.373474646743524,
+      "bestLoss": 1.373474646743524,
+      "learningRate": 0.007959536998847744,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:28:03.628647-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 101.9,
+      "memoryMB": 94.73303985595703,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 9,
+      "loss": 1.4242404907486383,
+      "bestLoss": 1.373474646743524,
+      "learningRate": 0.006579634122155991,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:28:04.992718-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 100,
+      "memoryMB": 82.71601867675781,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 10,
+      "loss": 1.2979378358416405,
+      "bestLoss": 1.2979378358416405,
+      "learningRate": 0.005050000000000001,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:28:06.365323-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 100.9,
+      "memoryMB": 70.97982788085938,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 11,
+      "loss": 1.2215725885283792,
+      "bestLoss": 1.2215725885283792,
+      "learningRate": 0.0035203658778440107,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:28:07.728011-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 99.3,
+      "memoryMB": 122.91020965576172,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 12,
+      "loss": 1.2015219672243969,
+      "bestLoss": 1.2015219672243969,
+      "learningRate": 0.0021404630011522584,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:28:09.082205-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 96.2,
+      "memoryMB": 110.86487579345703,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 13,
+      "loss": 1.1398349552519424,
+      "bestLoss": 1.1398349552519424,
+      "learningRate": 0.00104536587784401,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:28:10.462036-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 98.4,
+      "memoryMB": 98.66153717041016,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 14,
+      "loss": 1.1283837130746592,
+      "bestLoss": 1.1283837130746592,
+      "learningRate": 0.00034227024433899005,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:28:11.820251-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 98,
+      "memoryMB": 86.57103729248047,
+      "gpuPercent": 0
+    }
+  ],
+  "bestLoss": 1.1283837130746592,
+  "finalLoss": 1.1283837130746592,
+  "totalEpochs": 15
+}

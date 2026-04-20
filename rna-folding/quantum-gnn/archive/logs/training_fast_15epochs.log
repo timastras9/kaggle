@@ -1,0 +1,73 @@
+⚡ FAST MODE ENABLED: Using classical approximation (100x+ faster)
+╔═══════════════════════════════════════════╗
+║  Quantum Cybersecurity AI - Training      ║
+╚═══════════════════════════════════════════╝
+
+🔄 Epochs: 15
+📈 Learning Rate: 0.0100
+📁 Data: data/exploits/final_cyber_training.json
+💾 Metrics: metrics
+ℹ️  RAG: Disabled (use --rag to enable)
+
+📦 Loaded 123 conversation pairs
+🧠 Initializing Quantum Cybersecurity GNN...
+💾 Local metrics: metrics/train-1763274468.json
+📝 Training BPE tokenizer...
+✅ BPE tokenizer trained: 500 tokens (target: 500)
+📚 Vocabulary size: 500 tokens (BPE-based)
+🔨 Building conversation graphs with BPE tokenization...
+🚀 FAST MODE: Using classical approximation (100x+ faster)
+🔧 Initializing fast quantum embedding layer...
+🚀 Starting training...
+
+📊 Session ID: train-1763274468
+📈 View metrics: https://quantum-gnn-metrics.pages.dev/metrics?session=train-1763274468
+⏱️  Metrics interval: 300 seconds (smart batching enabled)
+
+2025/11/15 22:27:51 Epoch   0/15: Loss = 2.5021 (Best: 2.5021) LR = 0.00100 [Trained on 123 dialogs]
+2025/11/15 22:27:52    📊 Metrics submitted to dashboard (buffered 1 epochs)
+2025/11/15 22:27:53 Epoch   1/15: Loss = 1.6961 (Best: 1.6961) LR = 0.00280 [Trained on 123 dialogs]
+2025/11/15 22:27:55 Epoch   2/15: Loss = 1.4891 (Best: 1.4891) LR = 0.00460 [Trained on 123 dialogs]
+2025/11/15 22:27:56 Epoch   3/15: Loss = 1.3959 (Best: 1.3959) LR = 0.00640 [Trained on 123 dialogs]
+2025/11/15 22:27:57 Epoch   4/15: Loss = 1.5302 (Best: 1.3959) LR = 0.00820 [Trained on 123 dialogs]
+2025/11/15 22:27:59 Epoch   5/15: Loss = 1.4746 (Best: 1.3959) LR = 0.01000 [Trained on 123 dialogs]
+2025/11/15 22:28:00 Epoch   6/15: Loss = 1.4555 (Best: 1.3959) LR = 0.00976 [Trained on 123 dialogs]
+2025/11/15 22:28:01 Epoch   7/15: Loss = 1.5193 (Best: 1.3959) LR = 0.00905 [Trained on 123 dialogs]
+2025/11/15 22:28:03 Epoch   8/15: Loss = 1.3735 (Best: 1.3735) LR = 0.00796 [Trained on 123 dialogs]
+2025/11/15 22:28:04 Epoch   9/15: Loss = 1.4242 (Best: 1.3735) LR = 0.00658 [Trained on 123 dialogs]
+2025/11/15 22:28:05 Epoch  10/15: Loss = 1.2979 (Best: 1.2979) LR = 0.00505 [Trained on 123 dialogs]
+2025/11/15 22:28:07 Epoch  11/15: Loss = 1.2216 (Best: 1.2216) LR = 0.00352 [Trained on 123 dialogs]
+2025/11/15 22:28:08 Epoch  12/15: Loss = 1.2015 (Best: 1.2015) LR = 0.00214 [Trained on 123 dialogs]
+2025/11/15 22:28:10 Epoch  13/15: Loss = 1.1398 (Best: 1.1398) LR = 0.00105 [Trained on 123 dialogs]
+2025/11/15 22:28:11 Epoch  14/15: Loss = 1.1284 (Best: 1.1284) LR = 0.00034 [Trained on 123 dialogs]
+2025/11/15 22:28:20    📊 Metrics submitted to dashboard (buffered 1 epochs)
+
+✅ Training complete in 29.629975166s
+🎯 Final Loss: 1.1284
+
+🧪 Testing Cybersecurity Conversation Generation...
+
+👤 User: What is a buffer overflow?
+🤖 AI:   i</w> default</w> print</w> ab as i</w> < sock targe + i</w> i i h sy al</w> i</w> \\n\</w> 6 i</w> ) et</w> i</w> \n# lo \\n\</w> h \\n\</w> windows</w> b
+
+👤 User: How does SQL injection work?
+🤖 AI:   i</w> \\n ps</w> ab pro tar a</w> i</w> i</w> \\n\</w> }</w> i )</w> ac al</w> )</w> inf priv i</w> ver \\n\</w> technique</w> k r et</w> priv i</w> 11 11 h
+
+👤 User: Tell me about XSS vulnerabilities
+🤖 AI:   i</w> techniqu si as cre db- ==== .</w> niqu targe \\n\</w> se</w> niqu $ h i inf pas 6 6 i</w> au et</w> et</w> lo ac \\n\</w> ent</w> priv par
+
+👤 User: How can I detect a DoS attack?
+🤖 AI:   i</w> le</w> cre ==== a</w> cont '</w> if \\n\</w> specif $ i </w> al</w> </w> 2</w> d</w> au di ver \\n\</w> \n# ) e-20 create</w> \\n\</w> windows</w> ent</w> d</w> \n$
+
+👤 User: What are Windows vulnerabilities?
+🤖 AI:   i</w> plat default</w> type</w> all 0</w> ==== exec i</w> targe i</w> [ </w> i</w> .</w> </w> al</w> i</w> inf te technique</w> technique</w> technique</w> technique</w> \\n\</w> et</w> \\n\</w> ent</w> create</w> par
+
+👤 User: Explain remote code execution
+🤖 AI:   i</w> si execu ech le</w> as port</w> i</w> .</w> string</w> 00 + }</w> specif i con .</w> h service</w> d</w> k au au ver i</w> lo h lo lo i</w>
+
+👤 User: How do I secure my system?
+🤖 AI:   i</w> as cre db- ag i</w> sock targe i</w> se</w> te</w> 80 i</w> injection</w> inf inf typ te k sy k technique</w> port</w> ac ent</w> \\n\</w> 11 create</w> windows</w> h>\n#include</w>
+
+👤 User: What is a zero-day exploit?
+🤖 AI:   i</w> si as socket</w> 0</w> tar integer</w> ab an</w> i</w> specif \\n\</w> i )</w> </w> i</w> j d</w> priv socket</w> ver ver i</w> port</w> et</w> ac priv create</w> priv ac
+

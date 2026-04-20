@@ -1,0 +1,47 @@
+LSTM Training Log v2
+Started: 2025-11-16T00:49:53-08:00
+Epochs: 30, LR: 0.0100, Hidden: 128, Layers: 2
+Data: data/linux_cmd_dialogs.json (807 pairs)
+Vocab Size: 500
+
+Epoch   0/30: Loss = 5.3091 (Best: 5.3091) LR = 0.01000
+Epoch   1/30: Loss = 5.0147 (Best: 5.0147) LR = 0.00969
+Epoch   2/30: Loss = 4.9044 (Best: 4.9044) LR = 0.00938
+Epoch   3/30: Loss = 4.8241 (Best: 4.8241) LR = 0.00907
+Epoch   4/30: Loss = 4.7585 (Best: 4.7585) LR = 0.00876
+Epoch   5/30: Loss = 4.7031 (Best: 4.7031) LR = 0.00845
+Epoch   6/30: Loss = 4.6556 (Best: 4.6556) LR = 0.00814
+Epoch   7/30: Loss = 4.6143 (Best: 4.6143) LR = 0.00783
+Epoch   8/30: Loss = 4.5780 (Best: 4.5780) LR = 0.00752
+Epoch   9/30: Loss = 4.5458 (Best: 4.5458) LR = 0.00721
+Epoch  10/30: Loss = 4.5170 (Best: 4.5170) LR = 0.00690
+
+   [Test Generation]
+   Q: What is buffer overflow?
+   A: [START] i um or la ver mes write on it sy p split op m h d m the g po rename z p w f in pack en ing
+
+Epoch  11/30: Loss = 4.4911 (Best: 4.4911) LR = 0.00659
+Epoch  12/30: Loss = 4.4676 (Best: 4.4676) LR = 0.00628
+Epoch  13/30: Loss = 4.4463 (Best: 4.4463) LR = 0.00597
+Epoch  14/30: Loss = 4.4270 (Best: 4.4270) LR = 0.00566
+Epoch  15/30: Loss = 4.4094 (Best: 4.4094) LR = 0.00534
+poch   1/30: Loss = 5.0147 (Best: 5.0147) LR = 0.00969
+Epoch   2/30: Loss = 4.9044 (Best: 4.9044) LR = 0.00938
+Epoch   3/30: Loss = 4.8241 (Best: 4.8241) LR = 0.00907
+Epoch   4/30: Loss = 4.7585 (Best: 4.7585) LR = 0.00876
+Epoch   5/30: Loss = 4.7031 (Best: 4.7031) LR = 0.00845
+Epoch   6/30: Loss = 4.6556 (Best: 4.6556) LR = 0.00814
+Epoch   7/30: Loss = 4.6143 (Best: 4.6143) LR = 0.00783
+Epoch   8/30: Loss = 4.5780 (Best: 4.5780) LR = 0.00752
+Epoch   9/30: Loss = 4.5458 (Best: 4.5458) LR = 0.00721
+Epoch  10/30: Loss = 4.5170 (Best: 4.5170) LR = 0.00690
+
+   [Test Generation]
+   Q: What is buffer overflow?
+   A: [START] i um or la ver mes write on it sy p split op m h d m the g po rename z p w f in pack en ing
+
+Epoch  11/30: Loss = 4.4911 (Best: 4.4911) LR = 0.00659
+Epoch  12/30: Loss = 4.4676 (Best: 4.4676) LR = 0.00628
+Epoch  13/30: Loss = 4.4463 (Best: 4.4463) LR = 0.00597
+Epoch  14/30: Loss = 4.4270 (Best: 4.4270) LR = 0.00566
+Epoch  15/30: Loss = 4.4094 (Best: 4.4094) LR = 0.00534

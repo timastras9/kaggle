@@ -1,0 +1,62 @@
+{
+  "sessionId": "train-1763271952",
+  "startTime": "2025-11-15T21:45:52.594912-08:00",
+  "status": "running",
+  "config": {
+    "model": {
+      "vocabSize": 0,
+      "embeddingDim": 32,
+      "hiddenDim": 32,
+      "numLayers": 2,
+      "numHeads": 2,
+      "numQubits": 6
+    },
+    "training": {
+      "epochs": 100,
+      "learningRate": 0.001,
+      "batchSize": 1,
+      "warmupEpochs": 10,
+      "useGpu": true
+    },
+    "data": {
+      "dataPath": "data/exploits/final_cyber_training.json",
+      "maxPairs": 123,
+      "ragEnabled": false
+    },
+    "system": {
+      "os": "darwin",
+      "cpuCores": 12,
+      "gpuAvailable": true,
+      "goVersion": "go1.25.1"
+    }
+  },
+  "metrics": [
+    {
+      "epoch": 0,
+      "loss": 6.0886474086601705,
+      "bestLoss": 6.0886474086601705,
+      "learningRate": 0.0001,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T21:56:21.735046-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 1039.1,
+      "memoryMB": 74.96831512451172,
+      "gpuPercent": 0
+    },
+    {
+      "epoch": 1,
+      "loss": 4.996430410412789,
+      "bestLoss": 4.996430410412789,
+      "learningRate": 0.00019,
+      "dialogs": 123,
+      "timestamp": "2025-11-15T22:06:55.364518-08:00",
+      "durationSeconds": 0,
+      "cpuPercent": 504.9,
+      "memoryMB": 125.47000885009766,
+      "gpuPercent": 0
+    }
+  ],
+  "bestLoss": 4.996430410412789,
+  "finalLoss": 4.996430410412789,
+  "totalEpochs": 2
+}

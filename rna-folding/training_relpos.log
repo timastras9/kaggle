@@ -1,0 +1,366 @@
+Using device: mps
+Loaded 55 samples
+Train: 44, Val: 11
+Trainable parameters: 4,246,017
+Training:   0%|          | 0/11 [00:00<?, ?it/s]/Users/tim/kaggle/rna-folding/src/model.py:29: UserWarning: The operator 'aten::logspace.out' is not currently supported on the MPS backend and will fall back to run on the CPU. This may have performance implications. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/mps/MPSFallback.mm:15.)
+  boundaries = torch.logspace(0, np.log2(max_len), num_buckets - 1, base=2, device=device)
+Training:   9%|▉         | 1/11 [00:00<00:03,  2.63it/s]Training:  18%|█▊        | 2/11 [00:00<00:02,  3.96it/s]Training:  36%|███▋      | 4/11 [00:00<00:01,  6.23it/s]Training:  45%|████▌     | 5/11 [00:00<00:00,  6.22it/s]Training:  64%|██████▎   | 7/11 [00:01<00:00,  8.45it/s]Training:  91%|█████████ | 10/11 [00:01<00:00, 12.53it/s]Training: 100%|██████████| 11/11 [00:01<00:00,  8.94it/s]
+Epoch 1/150 | Train Loss: 20.2815 | Val Loss: 18.4197
+  Saved best model (val_loss: 18.4197)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  18%|█▊        | 2/11 [00:00<00:00,  9.25it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 11.93it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 17.81it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 19.04it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 17.00it/s]
+Epoch 2/150 | Train Loss: 20.5006 | Val Loss: 17.6656
+  Saved best model (val_loss: 17.6656)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  18%|█▊        | 2/11 [00:00<00:00, 19.18it/s]Training:  45%|████▌     | 5/11 [00:00<00:00, 22.58it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 22.47it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 23.98it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 23.22it/s]
+Epoch 3/150 | Train Loss: 18.9684 | Val Loss: 16.4183
+  Saved best model (val_loss: 16.4183)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.94it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.30it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 26.44it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.17it/s]
+Epoch 4/150 | Train Loss: 17.3868 | Val Loss: 14.4252
+  Saved best model (val_loss: 14.4252)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 23.46it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 26.26it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 27.42it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 25.78it/s]
+Epoch 5/150 | Train Loss: 15.1905 | Val Loss: 11.5565
+  Saved best model (val_loss: 11.5565)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.60it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 27.21it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 26.70it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 25.45it/s]
+Epoch 6/150 | Train Loss: 12.2356 | Val Loss: 10.5396
+  Saved best model (val_loss: 10.5396)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 24.38it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 27.06it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 28.11it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.19it/s]
+Epoch 7/150 | Train Loss: 12.0909 | Val Loss: 10.1949
+  Saved best model (val_loss: 10.1949)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:   9%|▉         | 1/11 [00:00<00:01,  7.34it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 17.36it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 24.04it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 25.07it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 22.41it/s]
+Epoch 8/150 | Train Loss: 11.1533 | Val Loss: 9.4827
+  Saved best model (val_loss: 9.4827)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.12it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 27.46it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 26.87it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 26.39it/s]
+Epoch 9/150 | Train Loss: 10.4553 | Val Loss: 8.6570
+  Saved best model (val_loss: 8.6570)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 23.21it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 24.95it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 26.29it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 25.37it/s]
+Epoch 10/150 | Train Loss: 9.9729 | Val Loss: 7.5798
+  Saved best model (val_loss: 7.5798)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 30.15it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 27.24it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 25.23it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 26.04it/s]
+Epoch 11/150 | Train Loss: 9.0494 | Val Loss: 6.4580
+  Saved best model (val_loss: 6.4580)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  18%|█▊        | 2/11 [00:00<00:00, 17.86it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 26.17it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 27.94it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 26.30it/s]
+Epoch 12/150 | Train Loss: 7.5575 | Val Loss: 5.5413
+  Saved best model (val_loss: 5.5413)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.02it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 27.80it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 27.27it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 26.61it/s]
+Epoch 13/150 | Train Loss: 6.4771 | Val Loss: 5.0324
+  Saved best model (val_loss: 5.0324)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 22.46it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 23.21it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 27.21it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 26.29it/s]
+Epoch 14/150 | Train Loss: 6.3416 | Val Loss: 4.7306
+  Saved best model (val_loss: 4.7306)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.29it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.67it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 29.12it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.12it/s]
+Epoch 15/150 | Train Loss: 5.7088 | Val Loss: 4.1821
+  Saved best model (val_loss: 4.1821)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 25.48it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.34it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.91it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.54it/s]
+Epoch 16/150 | Train Loss: 5.7121 | Val Loss: 4.0022
+  Saved best model (val_loss: 4.0022)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.10it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.33it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.43it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.88it/s]
+Epoch 17/150 | Train Loss: 5.3831 | Val Loss: 3.6249
+  Saved best model (val_loss: 3.6249)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.28it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.07it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.36it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.92it/s]
+Epoch 18/150 | Train Loss: 4.7485 | Val Loss: 3.3124
+  Saved best model (val_loss: 3.3124)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.48it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.85it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.35it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.41it/s]
+Epoch 19/150 | Train Loss: 4.6096 | Val Loss: 3.5779
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.00it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.61it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.61it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.71it/s]
+Epoch 20/150 | Train Loss: 4.1307 | Val Loss: 2.9880
+  Saved best model (val_loss: 2.9880)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 24.89it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.27it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 20.52it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 22.79it/s]
+Epoch 21/150 | Train Loss: 3.7099 | Val Loss: 2.6421
+  Saved best model (val_loss: 2.6421)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 21.13it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 28.13it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.23it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.15it/s]
+Epoch 22/150 | Train Loss: 3.8091 | Val Loss: 2.4600
+  Saved best model (val_loss: 2.4600)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.12it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 33.09it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.60it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.07it/s]
+Epoch 23/150 | Train Loss: 3.8420 | Val Loss: 2.3031
+  Saved best model (val_loss: 2.3031)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.49it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.05it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.68it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.44it/s]
+Epoch 24/150 | Train Loss: 3.5947 | Val Loss: 2.2745
+  Saved best model (val_loss: 2.2745)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.59it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.25it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.74it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.15it/s]
+Epoch 25/150 | Train Loss: 3.5381 | Val Loss: 2.0359
+  Saved best model (val_loss: 2.0359)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.29it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.66it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 27.56it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 26.57it/s]
+Epoch 26/150 | Train Loss: 3.1763 | Val Loss: 1.9555
+  Saved best model (val_loss: 1.9555)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 19.95it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 21.50it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 21.00it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 21.04it/s]
+Epoch 27/150 | Train Loss: 3.3223 | Val Loss: 1.9534
+  Saved best model (val_loss: 1.9534)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.36it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.29it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 28.57it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.58it/s]
+Epoch 28/150 | Train Loss: 3.0478 | Val Loss: 1.8961
+  Saved best model (val_loss: 1.8961)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 24.09it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 28.80it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 28.85it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.01it/s]
+Epoch 29/150 | Train Loss: 3.0811 | Val Loss: 1.7920
+  Saved best model (val_loss: 1.7920)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.81it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 29.27it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 27.62it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.09it/s]
+Epoch 30/150 | Train Loss: 2.9404 | Val Loss: 1.9207
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.37it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 28.35it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 28.51it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.36it/s]
+Epoch 31/150 | Train Loss: 3.0773 | Val Loss: 1.9962
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.24it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.58it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.49it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.45it/s]
+Epoch 32/150 | Train Loss: 2.7499 | Val Loss: 1.6886
+  Saved best model (val_loss: 1.6886)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.20it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 33.21it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.81it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.26it/s]
+Epoch 33/150 | Train Loss: 2.7570 | Val Loss: 2.0930
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.70it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 27.96it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 28.32it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 26.96it/s]
+Epoch 34/150 | Train Loss: 2.6832 | Val Loss: 1.6198
+  Saved best model (val_loss: 1.6198)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  18%|█▊        | 2/11 [00:00<00:00, 16.81it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 26.64it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 29.21it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.61it/s]
+Epoch 35/150 | Train Loss: 2.3924 | Val Loss: 1.5725
+  Saved best model (val_loss: 1.5725)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.88it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.70it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.08it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.97it/s]
+Epoch 36/150 | Train Loss: 2.6425 | Val Loss: 1.5471
+  Saved best model (val_loss: 1.5471)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.80it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.02it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.32it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.20it/s]
+Epoch 37/150 | Train Loss: 2.5579 | Val Loss: 1.6559
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.58it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.94it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 29.64it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.83it/s]
+Epoch 38/150 | Train Loss: 2.8022 | Val Loss: 1.4924
+  Saved best model (val_loss: 1.4924)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 24.08it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.00it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.84it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.12it/s]
+Epoch 39/150 | Train Loss: 2.6692 | Val Loss: 1.5930
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.79it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.17it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.82it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.93it/s]
+Epoch 40/150 | Train Loss: 2.7924 | Val Loss: 1.5307
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.84it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.63it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.97it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.88it/s]
+Epoch 41/150 | Train Loss: 2.7651 | Val Loss: 1.5277
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.59it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 27.20it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 27.83it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 26.99it/s]
+Epoch 42/150 | Train Loss: 2.4796 | Val Loss: 1.5234
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.99it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.06it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.66it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.27it/s]
+Epoch 43/150 | Train Loss: 2.8751 | Val Loss: 1.4488
+  Saved best model (val_loss: 1.4488)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.75it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.92it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 29.82it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.38it/s]
+Epoch 44/150 | Train Loss: 2.4523 | Val Loss: 1.3962
+  Saved best model (val_loss: 1.3962)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 24.82it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 27.35it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 27.92it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 26.67it/s]
+Epoch 45/150 | Train Loss: 2.7744 | Val Loss: 1.5155
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.83it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.74it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.29it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.29it/s]
+Epoch 46/150 | Train Loss: 2.5871 | Val Loss: 1.4076
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.10it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.42it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.97it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.26it/s]
+Epoch 47/150 | Train Loss: 2.5483 | Val Loss: 1.3289
+  Saved best model (val_loss: 1.3289)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.35it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.83it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.94it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.84it/s]
+Epoch 48/150 | Train Loss: 2.3456 | Val Loss: 1.3247
+  Saved best model (val_loss: 1.3247)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 31.76it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 32.58it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.24it/s]
+Epoch 49/150 | Train Loss: 2.3531 | Val Loss: 1.5616
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 31.79it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 31.33it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.33it/s]
+Epoch 50/150 | Train Loss: 2.3349 | Val Loss: 1.2336
+  Saved best model (val_loss: 1.2336)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.79it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.92it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.85it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.57it/s]
+Epoch 51/150 | Train Loss: 2.4992 | Val Loss: 1.2085
+  Saved best model (val_loss: 1.2085)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 31.56it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 31.56it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.85it/s]
+Epoch 52/150 | Train Loss: 2.4031 | Val Loss: 1.3850
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.61it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.54it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.24it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.29it/s]
+Epoch 53/150 | Train Loss: 2.2067 | Val Loss: 1.1681
+  Saved best model (val_loss: 1.1681)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.98it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.20it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.58it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.17it/s]
+Epoch 54/150 | Train Loss: 2.0682 | Val Loss: 1.2635
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 25.77it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.17it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.62it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.59it/s]
+Epoch 55/150 | Train Loss: 2.1571 | Val Loss: 1.2593
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.00it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.26it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.77it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.93it/s]
+Epoch 56/150 | Train Loss: 2.3889 | Val Loss: 1.1680
+  Saved best model (val_loss: 1.1680)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.37it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 28.31it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 28.55it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.97it/s]
+Epoch 57/150 | Train Loss: 1.9541 | Val Loss: 1.2143
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 30.92it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 26.86it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.16it/s]
+Epoch 58/150 | Train Loss: 2.2147 | Val Loss: 1.0964
+  Saved best model (val_loss: 1.0964)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.50it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.29it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.62it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.69it/s]
+Epoch 59/150 | Train Loss: 2.0165 | Val Loss: 1.1865
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.26it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.65it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.23it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.18it/s]
+Epoch 60/150 | Train Loss: 2.0029 | Val Loss: 1.0909
+  Saved best model (val_loss: 1.0909)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.50it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.86it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.51it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.02it/s]
+Epoch 61/150 | Train Loss: 1.8063 | Val Loss: 1.2853
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.24it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.96it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.77it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.57it/s]
+Epoch 62/150 | Train Loss: 1.8644 | Val Loss: 1.0481
+  Saved best model (val_loss: 1.0481)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.52it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 33.02it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.39it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.22it/s]
+Epoch 63/150 | Train Loss: 1.9226 | Val Loss: 0.9873
+  Saved best model (val_loss: 0.9873)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.10it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.09it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.56it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.94it/s]
+Epoch 64/150 | Train Loss: 1.7727 | Val Loss: 1.0652
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.33it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.67it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.18it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.24it/s]
+Epoch 65/150 | Train Loss: 1.8347 | Val Loss: 1.0649
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 24.53it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 25.65it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 27.12it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 25.09it/s]
+Epoch 66/150 | Train Loss: 1.7935 | Val Loss: 1.2621
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.28it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 26.50it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 30.45it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.07it/s]
+Epoch 67/150 | Train Loss: 2.0071 | Val Loss: 1.1090
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 23.03it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 27.17it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.16it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.19it/s]
+Epoch 68/150 | Train Loss: 1.6902 | Val Loss: 0.9751
+  Saved best model (val_loss: 0.9751)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.39it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.64it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.09it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.93it/s]
+Epoch 69/150 | Train Loss: 1.6509 | Val Loss: 1.0870
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.66it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 27.68it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 28.63it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.80it/s]
+Epoch 70/150 | Train Loss: 1.6439 | Val Loss: 1.0023
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.45it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 29.71it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 29.69it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.70it/s]
+Epoch 71/150 | Train Loss: 1.5844 | Val Loss: 0.9772
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.79it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.49it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.67it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.53it/s]
+Epoch 72/150 | Train Loss: 1.8147 | Val Loss: 0.9732
+  Saved best model (val_loss: 0.9732)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.54it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.79it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.71it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.68it/s]
+Epoch 73/150 | Train Loss: 1.7116 | Val Loss: 0.8986
+  Saved best model (val_loss: 0.8986)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 33.13it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 32.99it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.32it/s]
+Epoch 74/150 | Train Loss: 1.8132 | Val Loss: 0.9121
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.95it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.16it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.49it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.70it/s]
+Epoch 75/150 | Train Loss: 1.6186 | Val Loss: 0.9204
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 31.81it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 29.94it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.49it/s]
+Epoch 76/150 | Train Loss: 1.4620 | Val Loss: 0.7916
+  Saved best model (val_loss: 0.7916)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 30.01it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 31.15it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.54it/s]
+Epoch 77/150 | Train Loss: 1.4644 | Val Loss: 1.0372
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 25.76it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.13it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.72it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.02it/s]
+Epoch 78/150 | Train Loss: 1.5931 | Val Loss: 1.0713
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.79it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.19it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.07it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.28it/s]
+Epoch 79/150 | Train Loss: 1.5672 | Val Loss: 0.8540
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.99it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.59it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.23it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.98it/s]
+Epoch 80/150 | Train Loss: 1.6373 | Val Loss: 0.8384
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.12it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.12it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.39it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.68it/s]
+Epoch 81/150 | Train Loss: 1.4457 | Val Loss: 1.0011
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 23.72it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.02it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.13it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.45it/s]
+Epoch 82/150 | Train Loss: 1.3150 | Val Loss: 0.8366
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.27it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.58it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.32it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.57it/s]
+Epoch 83/150 | Train Loss: 1.5097 | Val Loss: 0.8077
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 25.09it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.57it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.24it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.54it/s]
+Epoch 84/150 | Train Loss: 1.4339 | Val Loss: 0.8537
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.84it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.29it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.19it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.07it/s]
+Epoch 85/150 | Train Loss: 1.5333 | Val Loss: 0.8365
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.18it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.12it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.69it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.52it/s]
+Epoch 86/150 | Train Loss: 1.2890 | Val Loss: 0.8902
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.38it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.47it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.07it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.98it/s]
+Epoch 87/150 | Train Loss: 1.3726 | Val Loss: 0.8367
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.01it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.59it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.86it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.71it/s]
+Epoch 88/150 | Train Loss: 1.4046 | Val Loss: 1.0132
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 24.43it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.01it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.34it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.80it/s]
+Epoch 89/150 | Train Loss: 1.5368 | Val Loss: 0.8595
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.02it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.56it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.80it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.91it/s]
+Epoch 90/150 | Train Loss: 1.3217 | Val Loss: 0.7490
+  Saved best model (val_loss: 0.7490)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.17it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.50it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.77it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.83it/s]
+Epoch 91/150 | Train Loss: 1.3478 | Val Loss: 0.8354
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.64it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.67it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.84it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.67it/s]
+Epoch 92/150 | Train Loss: 1.3980 | Val Loss: 0.7294
+  Saved best model (val_loss: 0.7294)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.55it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.83it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.51it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.44it/s]
+Epoch 93/150 | Train Loss: 1.4452 | Val Loss: 0.8110
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 31.60it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 32.61it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.93it/s]
+Epoch 94/150 | Train Loss: 1.4673 | Val Loss: 0.7468
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.46it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.17it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.66it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.93it/s]
+Epoch 95/150 | Train Loss: 1.4948 | Val Loss: 0.7605
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 31.57it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 32.37it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.81it/s]
+Epoch 96/150 | Train Loss: 1.4228 | Val Loss: 0.7129
+  Saved best model (val_loss: 0.7129)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.11it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.43it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 29.56it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.56it/s]
+Epoch 97/150 | Train Loss: 1.3029 | Val Loss: 0.7122
+  Saved best model (val_loss: 0.7122)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.52it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.70it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.78it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.96it/s]
+Epoch 98/150 | Train Loss: 1.2982 | Val Loss: 0.7249
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.72it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.34it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.72it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.53it/s]
+Epoch 99/150 | Train Loss: 1.2337 | Val Loss: 0.7723
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.80it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.38it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.61it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.04it/s]
+Epoch 100/150 | Train Loss: 1.2532 | Val Loss: 0.7492
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.62it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.71it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.14it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.00it/s]
+Epoch 101/150 | Train Loss: 1.1294 | Val Loss: 0.7021
+  Saved best model (val_loss: 0.7021)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 25.44it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.20it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.47it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.45it/s]
+Epoch 102/150 | Train Loss: 1.1727 | Val Loss: 0.6957
+  Saved best model (val_loss: 0.6957)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.47it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.09it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.22it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.10it/s]
+Epoch 103/150 | Train Loss: 1.4350 | Val Loss: 0.7103
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.23it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.75it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.64it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.34it/s]
+Epoch 104/150 | Train Loss: 1.1348 | Val Loss: 0.7152
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.84it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.97it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.74it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.40it/s]
+Epoch 105/150 | Train Loss: 1.3216 | Val Loss: 0.6986
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.26it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.46it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.45it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.38it/s]
+Epoch 106/150 | Train Loss: 1.2550 | Val Loss: 1.0787
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.33it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.16it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.54it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.23it/s]
+Epoch 107/150 | Train Loss: 1.0945 | Val Loss: 0.7556
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.95it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.37it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.78it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.26it/s]
+Epoch 108/150 | Train Loss: 1.2770 | Val Loss: 0.7226
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.94it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.42it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.01it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.88it/s]
+Epoch 109/150 | Train Loss: 1.0971 | Val Loss: 0.7628
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 31.52it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 33.25it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.81it/s]
+Epoch 110/150 | Train Loss: 1.1157 | Val Loss: 0.7806
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 31.90it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 33.32it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.67it/s]
+Epoch 111/150 | Train Loss: 1.2211 | Val Loss: 0.7355
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.65it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.60it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.50it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.40it/s]
+Epoch 112/150 | Train Loss: 1.2607 | Val Loss: 0.7836
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.03it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.50it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.92it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.74it/s]
+Epoch 113/150 | Train Loss: 1.1425 | Val Loss: 0.7556
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.11it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 33.53it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 33.72it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 33.24it/s]
+Epoch 114/150 | Train Loss: 1.0995 | Val Loss: 0.7623
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.91it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.65it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.80it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.00it/s]
+Epoch 115/150 | Train Loss: 1.0581 | Val Loss: 0.7450
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.08it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.10it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.82it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.77it/s]
+Epoch 116/150 | Train Loss: 1.0738 | Val Loss: 0.7287
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.19it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.10it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.05it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.09it/s]
+Epoch 117/150 | Train Loss: 1.2061 | Val Loss: 0.7433
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.75it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.22it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.05it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.76it/s]
+Epoch 118/150 | Train Loss: 1.1936 | Val Loss: 0.6972
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 31.32it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 31.27it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.12it/s]
+Epoch 119/150 | Train Loss: 1.0977 | Val Loss: 0.7473
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.45it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.20it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.86it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.21it/s]
+Epoch 120/150 | Train Loss: 1.1810 | Val Loss: 0.7426
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.77it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.89it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.28it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.39it/s]
+Epoch 121/150 | Train Loss: 1.0325 | Val Loss: 0.7016
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 25.91it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.81it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.85it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.87it/s]
+Epoch 122/150 | Train Loss: 1.0417 | Val Loss: 0.7288
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 25.13it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 27.29it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 28.42it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.88it/s]
+Epoch 123/150 | Train Loss: 0.9796 | Val Loss: 0.6950
+  Saved best model (val_loss: 0.6950)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 23.40it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.73it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.10it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.62it/s]
+Epoch 124/150 | Train Loss: 1.1429 | Val Loss: 0.7363
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 25.36it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 27.73it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 26.63it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 26.41it/s]
+Epoch 125/150 | Train Loss: 1.1181 | Val Loss: 0.6992
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.10it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 27.34it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 31.10it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.23it/s]
+Epoch 126/150 | Train Loss: 1.0354 | Val Loss: 0.7218
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.60it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.83it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.02it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.82it/s]
+Epoch 127/150 | Train Loss: 1.1079 | Val Loss: 0.7103
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.18it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 27.42it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 27.22it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 26.12it/s]
+Epoch 128/150 | Train Loss: 1.0275 | Val Loss: 0.7247
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.17it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 28.65it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 28.59it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.56it/s]
+Epoch 129/150 | Train Loss: 0.9442 | Val Loss: 0.7331
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.10it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.86it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.27it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.06it/s]
+Epoch 130/150 | Train Loss: 1.0669 | Val Loss: 0.6919
+  Saved best model (val_loss: 0.6919)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.86it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.15it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.85it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.62it/s]
+Epoch 131/150 | Train Loss: 1.1193 | Val Loss: 0.7110
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.96it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.86it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.41it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.50it/s]
+Epoch 132/150 | Train Loss: 0.9886 | Val Loss: 0.7199
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.34it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.35it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.59it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.34it/s]
+Epoch 133/150 | Train Loss: 1.0767 | Val Loss: 0.6823
+  Saved best model (val_loss: 0.6823)
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 31.50it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 32.83it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 32.29it/s]
+Epoch 134/150 | Train Loss: 1.1087 | Val Loss: 0.7330
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  36%|███▋      | 4/11 [00:00<00:00, 31.75it/s]Training:  73%|███████▎  | 8/11 [00:00<00:00, 32.76it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.16it/s]
+Epoch 135/150 | Train Loss: 0.9603 | Val Loss: 0.6896
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.14it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.05it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.38it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.61it/s]
+Epoch 136/150 | Train Loss: 0.9962 | Val Loss: 0.7064
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.16it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.57it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.83it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 31.60it/s]
+Epoch 137/150 | Train Loss: 1.1232 | Val Loss: 0.6948
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.04it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.83it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.61it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.66it/s]
+Epoch 138/150 | Train Loss: 0.9652 | Val Loss: 0.7033
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.44it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.88it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.49it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.52it/s]
+Epoch 139/150 | Train Loss: 1.0104 | Val Loss: 0.7140
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.13it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.69it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.28it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.30it/s]
+Epoch 140/150 | Train Loss: 1.1836 | Val Loss: 0.6927
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.09it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.24it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.47it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.85it/s]
+Epoch 141/150 | Train Loss: 0.9373 | Val Loss: 0.7057
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.11it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 25.71it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 29.68it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.33it/s]
+Epoch 142/150 | Train Loss: 0.9521 | Val Loss: 0.7128
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.26it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.87it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 29.64it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.19it/s]
+Epoch 143/150 | Train Loss: 1.1716 | Val Loss: 0.7105
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 25.88it/s]Training:  55%|█████▍    | 6/11 [00:00<00:00, 28.00it/s]Training:  82%|████████▏ | 9/11 [00:00<00:00, 28.14it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 27.18it/s]
+Epoch 144/150 | Train Loss: 1.1051 | Val Loss: 0.7064
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 29.13it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 30.75it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.44it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.84it/s]
+Epoch 145/150 | Train Loss: 1.0763 | Val Loss: 0.7066
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 25.68it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 29.67it/s]Training:  91%|█████████ | 10/11 [00:00<00:00, 29.01it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.14it/s]
+Epoch 146/150 | Train Loss: 0.9852 | Val Loss: 0.7003
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 28.86it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.44it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.94it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.22it/s]
+Epoch 147/150 | Train Loss: 1.0867 | Val Loss: 0.6954
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 27.85it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.30it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 28.93it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.19it/s]
+Epoch 148/150 | Train Loss: 1.0454 | Val Loss: 0.6975
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.71it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 32.11it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.80it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 30.61it/s]
+Epoch 149/150 | Train Loss: 1.0052 | Val Loss: 0.6981
+Training:   0%|          | 0/11 [00:00<?, ?it/s]Training:  27%|██▋       | 3/11 [00:00<00:00, 26.73it/s]Training:  64%|██████▎   | 7/11 [00:00<00:00, 31.19it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.99it/s]Training: 100%|██████████| 11/11 [00:00<00:00, 29.87it/s]
+Epoch 150/150 | Train Loss: 1.0195 | Val Loss: 0.6982
+
+Training complete! Best val loss: 0.6823
